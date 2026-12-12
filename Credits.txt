@@ -1,0 +1,41 @@
+木铎金声  /  京师广场
+北京师范大学海淀校园的三维外景重建
+
+图像
+建筑、雕塑、场地、植物、道具、行人均为 Blender 三维模型。实景照片和校园图仅用于核对结构、比例和配色。空气透视根据相机与表面的距离合成。天空采用下列 HDRI，光照时间、云层、季节与植被状态为创作选择。
+
+Poly Haven，CC0
+https://polyhaven.com/license
+Kloofendal 48d Partly Cloudy (Pure Sky)    https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Concrete Floor 02    https://polyhaven.com/a/concrete_floor_02
+Leafy Grass    https://polyhaven.com/a/leafy_grass
+Gravelly Sand    https://polyhaven.com/a/gravelly_sand
+天空贴图用于环境照明与天空反射。地面照片纹理与节点材质相混，用于花岗石、草皮和路面。
+
+声音
+《京师广场》为本片编写的钢琴小品，含采样乐器、混响和环境音。合成立体声声场不代表北师大现场同期声。另附无音乐的环境音轨。
+
+Piano samples from “Salamander Grand Piano” by Alexander Holm, licensed under CC BY 3.0.
+https://sfzinstruments.github.io/pianos/salamander/
+https://creativecommons.org/licenses/by/3.0/
+Samples distributed via https://tonejs.github.io/audio/salamander/
+Notes were resampled, transposed, filtered, enveloped, reverberated and mixed into an original composition.
+如将含钢琴的版本另行分发，请一并保留上述采样署名和许可链接。
+
+Thimras, Park ambiences, park_ambience_birds.wav, CC0
+https://opengameart.org/content/park-ambiences
+Anya_Media, empty city park.wav, CC0
+https://freesound.org/people/Anya_Media/sounds/529714/
+两段环境素材均经过截取、滤波和音量自动化，并混入合成的风声与自行车铃。环境素材许可见 https://creativecommons.org/publicdomain/zero/1.0/
+
+参考与复核
+北京师范大学信息网络中心  https://www.bnu.edu.cn/map/
+全景定位参考  https://lils.bnu.edu.cn/images/dt.png
+南门与主楼摄影参考  https://gjzw.bnu.edu.cn/images/2026-01/b3cfc69df8734f8eb9e1b9dfb7a55ef6.png
+校徽沿革  https://www.bnu.edu.cn/bsgs/86908.htm
+木铎金声与碑刻  https://kqh.me/column1/21/
+《北师景园荟》  https://xyh.bnu.edu.cn/docs/2022-03/950f113ea8204ff0bbe913ee2503b40b.pdf#page=14
+北京市住建委后主楼验收公报  https://zjw.beijing.gov.cn/bjjs/gcjs/kjzc/gzxx/319879/index.shtml
+另见 src/muduo_notes.txt、src/hall_notes.txt、src/trees_notes.txt，分别记录造型、建筑和绿化依据。
+
+尺寸为图上比例与照片推断。作品用于三维场景与漫游展示，不可作为工程测量成果。

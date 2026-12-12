@@ -1,0 +1,15 @@
+﻿id,zh_CN,en,x,y,z,point
+01,木铎,Muduo,-44.4,11.6,0.001,pivot
+02,地雕圆心,Inlay,0,0,0,pivot
+03,升旗台,Flag platform,0,29.45,0,plan
+04,南门题名屏,Gate screen,0,-44.15,0.008,pivot
+05,前主楼,Front hall,0,128,0.004,pivot
+06,后主楼,Rear tower,0,200.5,0,plan
+07,英东楼,Yingdong,-114,16,0,north wing
+08,京师大厦,Jingshi Hotel,106,-4,0,podium
+09,教十楼,Building 10,-115,71,0,main volume
+10,教二楼,Building 2,115,78,0,main volume
+11,教九楼,Building 9,-144,125,0,main volume
+12,教三楼,Building 3,144,125,0,main volume
+13,教八楼,Building 8,-112,174,0,main volume
+14,教四楼,Building 4,112,174,0,main volume

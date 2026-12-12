@@ -1,0 +1,183 @@
+{
+  "format_version": "1.0.0",
+  "project": "Muduo · Jingshi Square / 木铎金声 · 京师广场",
+  "coordinates": {
+    "unit": "metre",
+    "x": "east",
+    "y": "north",
+    "z": "up",
+    "origin": "centre of the circular inlay",
+    "georeferenced": false
+  },
+  "reposition": {
+    "BNU_Muduo": {
+      "translation_m": [
+        -44.4,
+        11.6,
+        0.001
+      ],
+      "rotation_degrees": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "front": "+X"
+    },
+    "BNU_MainHall": {
+      "translation_m": [
+        0,
+        128,
+        0.004
+      ],
+      "rotation_degrees": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "front": "-Y"
+    }
+  },
+  "authored_with": {
+    "assistant": "OpenAI Codex",
+    "roles": [
+      "scene integration, photography, sound, grading and quality control",
+      "monument, lettering and south gate",
+      "main building, structure and glass",
+      "vegetation, cyclists' parking and background walkers"
+    ],
+    "external_addons_required": [],
+    "blender": "5.3.1",
+    "blender_build": "6dba84d904e6",
+    "blender_python": "3.13.13",
+    "blender_numpy": "2.3.4",
+    "host_os": "Windows x64",
+    "os_build_at_packaging": "10.0.26300",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "vram_MiB_reported": 8188,
+    "driver_at_packaging": "617.14",
+    "external_python_at_packaging": "3.13.2",
+    "external_numpy_at_packaging": "2.4.6",
+    "pillow_at_packaging": "12.2.0",
+    "ffmpeg_distribution_file": "ffmpeg-win-x86_64-v9.0.2.exe",
+    "ffmpeg_features": [
+      "libx264",
+      "aac",
+      "curves",
+      "zscale"
+    ],
+    "audio_resynthesis_extras": [
+      "scipy"
+    ],
+    "optional_plan_png_renderer": "resvg-py==0.5.0",
+    "unrecorded_versions": [
+      "Codex client build",
+      "SciPy used for the original score",
+      "imageio-ffmpeg wrapper"
+    ]
+  },
+  "scene": {
+    "renderer": "Cycles",
+    "device_used": "OptiX GPU",
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.28,
+    "sun_elevation_deg": 47.82,
+    "sun_azimuth_math_deg": -47,
+    "sun_angle_deg": 0.75,
+    "sun_strength": 4.3,
+    "sky": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+    "sky_resolution": [
+      8192,
+      4096
+    ],
+    "fill_lights": 2,
+    "atmosphere": {
+      "method": "distance mist compositing",
+      "start_m": 5,
+      "depth_m": 620,
+      "scale": 0.34
+    },
+    "workfile_samples": 64,
+    "workfile_adaptive": true,
+    "adaptive_threshold": 0.026
+  },
+  "film": {
+    "frames": [
+      1,
+      1440
+    ],
+    "resolution": [
+      3840,
+      2160
+    ],
+    "fps": 24,
+    "seconds": 60,
+    "sensor_width_mm": 36,
+    "samples_per_shot": [
+      12,
+      12,
+      14,
+      12,
+      14,
+      14,
+      14,
+      16,
+      12
+    ],
+    "shot_start_frames": [
+      1,
+      169,
+      361,
+      505,
+      673,
+      817,
+      937,
+      1105,
+      1249
+    ],
+    "lens_mm": [
+      24,
+      20.8,
+      43.5,
+      22.5,
+      27.3,
+      67,
+      22.25,
+      20,
+      19.4
+    ],
+    "intermediate": "RGB 16-bit PNG",
+    "adaptive": false,
+    "denoiser": "OpenImageDenoise",
+    "motion_blur_shutter_frames": 0.43,
+    "bounces": {
+      "max": 4,
+      "diffuse": 2,
+      "glossy": 3,
+      "transmission": 4
+    },
+    "video": {
+      "encoder": "libx264",
+      "profile": "high",
+      "level": "5.1",
+      "preset": "slow",
+      "crf": 15.8,
+      "max_rate": "100M",
+      "format": "yuv420p",
+      "matrix": "bt709",
+      "color_range": "limited",
+      "gop": 48
+    },
+    "audio": {
+      "rate_Hz": 48000,
+      "channels_per_track": 2,
+      "codec": "AAC",
+      "tracks": [
+        "Piano + ambience 256k",
+        "Ambience 224k"
+      ]
+    }
+  }
+}

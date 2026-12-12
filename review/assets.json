@@ -1,0 +1,77 @@
+{
+  "BNU_Jingshi": {
+    "asset_collections": [],
+    "objects": 2519,
+    "scene_objects": 2465,
+    "images": 5,
+    "sounds": 2,
+    "cameras": 9,
+    "key_blocks": 30,
+    "relative_paths": true,
+    "external_libraries": 0
+  },
+  "BNU_Muduo": {
+    "asset_collections": [
+      "01 | Muduo"
+    ],
+    "objects": 31,
+    "scene_objects": 31,
+    "images": 0,
+    "sounds": 0,
+    "cameras": 1,
+    "key_blocks": 0,
+    "relative_paths": true,
+    "external_libraries": 0
+  },
+  "BNU_MainHall": {
+    "asset_collections": [
+      "02 | Main Hall"
+    ],
+    "objects": 286,
+    "scene_objects": 286,
+    "images": 0,
+    "sounds": 0,
+    "cameras": 1,
+    "key_blocks": 0,
+    "relative_paths": true,
+    "external_libraries": 0
+  },
+  "BNU_Outdoor": {
+    "asset_collections": [
+      "BNU • Bicycle bay • row_a",
+      "BNU • Bicycle bay • row_b",
+      "BNU • broad",
+      "BNU • broad_far",
+      "BNU • cedar",
+      "BNU • cedar_far",
+      "BNU • cedar_near",
+      "BNU • cosmos",
+      "BNU • cypress",
+      "BNU • flower",
+      "BNU • lotus",
+      "BNU • maple",
+      "BNU • maple_far",
+      "BNU • pine",
+      "BNU • pine_far",
+      "BNU • pine_near",
+      "BNU • salvia",
+      "BNU • shrub",
+      "BNU • sunflower",
+      "BNU • Walker • navy",
+      "BNU • Walker • sage",
+      "BNU • Walker • stone"
+    ],
+    "objects": 76,
+    "scene_objects": 24,
+    "images": 0,
+    "sounds": 0,
+    "cameras": 1,
+    "key_blocks": 29,
+    "relative_paths": true,
+    "external_libraries": 0
+  },
+  "append_test": {
+    "collections": 24,
+    "studio_rigs_imported": 0
+  }
+}

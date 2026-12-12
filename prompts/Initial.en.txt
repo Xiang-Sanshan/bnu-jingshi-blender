@@ -1,0 +1,9 @@
+English translation of the original Chinese request. The Chinese text is preserved verbatim in Initial.zh-CN.txt.
+
+Use Blender to reconstruct Beijing Normal University’s iconic Muduo monument, Jingshi Square and the Main Building as a complete, credible, photorealistic 3D world that can be filmed from different camera positions. Research the details of the real location in depth, including the university’s architecture, campus plan, landscaping and overall spatial layout.
+
+Create a 60-second cinematic walkthrough in 4K. Aim for realism in the architecture, surface finishes, vegetation, physical materials, cloth, natural light, atmospheric perspective, reflection, refraction, environmental motion and cinematography. Build the entire scene in real three-dimensional space. Avoid forced perspective designed for a single shot and stitched 2D backgrounds.
+
+Make full use of persistent execution and multiple subagents. Independently research, model, render, review, compare, revise and iterate. Ask different agents to critique historical accuracy, architectural structure, materials, light, motion, cinematography and the overall impression of realism. Identify anything that gives away the CGI and keep refining the result until it feels as if a modern film crew actually came to Beijing Normal University to shoot it.
+
+Deliver the complete Blender project, the final video and a record of the key improvements in each iteration. You may download and install any tools or plug-ins that help you complete the task.

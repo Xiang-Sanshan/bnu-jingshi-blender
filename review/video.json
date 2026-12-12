@@ -1,0 +1,68 @@
+{
+  "file": "BNU_Jingshi_4K.mp4",
+  "bytes": 413050198,
+  "tracks": [
+    {
+      "kind": "vide",
+      "codec": "avc1",
+      "samples": 1440,
+      "duration": 60.0,
+      "width": 3840,
+      "height": 2160,
+      "fps": 24.0
+    },
+    {
+      "kind": "soun",
+      "codec": "mp4a",
+      "samples": 2814,
+      "duration": 60.02133333333333,
+      "sample_rate": 48000
+    },
+    {
+      "kind": "soun",
+      "codec": "mp4a",
+      "samples": 2814,
+      "duration": 60.02133333333333,
+      "sample_rate": 48000
+    }
+  ],
+  "decoded_frames": 1440,
+  "luma_range": [
+    72.15,
+    132.0
+  ],
+  "min_spatial_std": 25.4527,
+  "min_interframe_difference": 0.96335,
+  "largest_8_transitions": [
+    169,
+    361,
+    505,
+    673,
+    817,
+    937,
+    1105,
+    1249
+  ],
+  "expected": [
+    169,
+    361,
+    505,
+    673,
+    817,
+    937,
+    1105,
+    1249
+  ],
+  "audio": [
+    {
+      "samples": 2880000,
+      "peak_db": -5.03,
+      "rms_db": -23.62
+    },
+    {
+      "samples": 2880000,
+      "peak_db": -12.25,
+      "rms_db": -28.66
+    }
+  ]
+}
