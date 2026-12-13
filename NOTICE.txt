@@ -1,43 +1,10 @@
-木铎金声 · 京师广场   /   Muduo · Jingshi Square
-来源、署名与使用边界   /   Credits and scope
+风过木铎 · 北京师范大学海淀校本部  /  A Lesson Remembered · BNU Haidian
+https://github.com/Xiang-Sanshan/bnu-jingshi-blender
 
-01  场址与原作品   /   Site and works depicted
-本项目独立重建北京师范大学海淀校园的外景。木铎原作“木铎金声一百年”由陈箫汀设计，题字及题诗与启功有关。这里的模型、文字轮廓和碑面是近似表现。校名、校徽、原雕塑、原题字、建筑设计与其他第三方表达不在本项目另行授权的范围内。未取得或宣称校方、原作者或权利方对模型再分发或商业使用的授权。公开发布完整可编辑复制件、商业使用或实物复制前，请独立核实相应依据，必要时取得许可。请勿把国旗及其图案用于商业广告。独立作品，请勿暗示官方背书。
-Independent study of Beijing Normal University’s Haidian campus. The centennial monument was designed by Chen Xiaoting (陈箫汀), with calligraphy and a poem by Qi Gong (启功). The reconstructed inscription, contours and stonework are approximate. No rights to the underlying artwork, calligraphy, architectural designs, names, emblems or other third-party expression are granted here. This project does not claim clearance from the university or original rights holders. Check rights before distributing editable replicas, using them commercially or making physical copies. Obtain permission where necessary. Do not use the Chinese national flag or its design in commercial advertising. No official endorsement is implied.
+v2.0.0   campus/
+制作来源、三维复原的依据、贴图、音乐与合成声音请见 campus/Credits.txt。单音逐项来源与文件摘要见 campus/src/orchestra.json。使用和署名范围见 LICENSE.txt 和 SOURCE.txt。
+For references, material sources, score and synthetic speech, see campus/Credits.txt. Individual sample URLs and hashes are in campus/src/orchestra.json. See LICENSE.txt and SOURCE.txt for scope and attribution.
 
-https://kqh.me/column1/21/
-https://www.bnu.edu.cn/map/
-https://www.bnu.edu.cn/bsgs/86908.htm
-https://ipc.court.gov.cn/zh-cn/news/view-6244.html
-https://ipr.mofcom.gov.cn/law/detail.shtml?id=2126
-https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e1206b52a484dfdba6ea8b76d75a7f0.html
-
-02  天空与表面   /   Sky and surfaces
-Poly Haven 图像资源采用 CC0。网站截图、官方照片、地图原件及字体文件不随包分发。
-The following Poly Haven assets are CC0. Reference photos, campus maps, website screenshots and font files are not included.
-https://polyhaven.com/license
-Kloofendal 48d Partly Cloudy (Pure Sky)   https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
-Concrete Floor 02   https://polyhaven.com/a/concrete_floor_02
-Leafy Grass   https://polyhaven.com/a/leafy_grass
-Gravelly Sand   https://polyhaven.com/a/gravelly_sand
-
-03  声音   /   Sound
-完整工程、重建包与成片才包含混音。仅使用独立模型的用户不必署名未使用的乐器采样。使用含钢琴的声音时，请保留以下采样署名和许可信息。
-Only the full project, rebuild inputs and film contain mixed audio. If you reuse the piano mix, retain this credit and license. Standalone models contain no sound.
-
-Salamander Grand Piano by Alexander Holm, CC BY 3.0 Unported.
-https://sfzinstruments.github.io/pianos/salamander/
-https://creativecommons.org/licenses/by/3.0/
-Samples distributed via https://tonejs.github.io/audio/salamander/
-Samples were resampled, transposed, filtered, enveloped, reverberated and mixed into a new arrangement.
-
-Park ambiences by Thimras, CC0.  https://opengameart.org/content/park-ambiences
-empty city park.wav by Anya_Media, CC0.  https://freesound.org/people/Anya_Media/sounds/529714/
-https://creativecommons.org/publicdomain/zero/1.0/
-Environmental recordings were trimmed, filtered and mixed with synthesized wind and a bicycle bell. They were not recorded on campus.
-声音素材各自的原始许可继续有效。原创配乐和混音中可许可的新增部分按 CC BY 4.0 提供。
-Existing licenses remain in effect. Licensable new contributions to the score and mixes are offered under CC BY 4.0.
-
-04  工具   /   Software
-项目使用 Codex 辅助研究、编程和审查，使用 Blender、Python 与 FFmpeg 制作。软件与第三方插件不在发行包内。所有技术配置均为工程级说明。
-Codex assisted with research, programming and review. Blender, Python and FFmpeg produced the deliverables. No applications, fonts, credentials, personal configuration files or third-party add-ons are distributed.
+v1.0.0   jingshi/
+早期京师广场工程及其授权说明保留于 jingshi/。钢琴等早期声音的来源见 jingshi/NOTICE.txt。
+The earlier square project and its original notices remain under jingshi/. See jingshi/NOTICE.txt for its piano and other sound sources.

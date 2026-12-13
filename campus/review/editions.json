@@ -1,0 +1,218 @@
+{
+  "BNU_Campus_4K.mp4": {
+    "sha256": "f1743baac341b9d95f2f97f5129ad34a74353c963842e4ca6fe62f7dfafbc307",
+    "audio": [
+      {
+        "language": "zho",
+        "enabled": true,
+        "channels": 2,
+        "name": "普通话 | Mandarin",
+        "original": "Master.wav",
+        "correlation_LR": [
+          0.9999264,
+          0.9999305
+        ],
+        "reference_samples": 2880000,
+        "decoded_samples": 2880000,
+        "decoded_pcm_sha256": "ba6558333e5bd1af3e61608b95e15bc5f4506413202b2dcfd74f18644f7c14f2"
+      },
+      {
+        "language": "zxx",
+        "enabled": false,
+        "channels": 2,
+        "name": "配乐与音效 | Music & effects",
+        "original": "MusicFX.wav",
+        "correlation_LR": [
+          0.9999416,
+          0.9999449
+        ],
+        "reference_samples": 2880000,
+        "decoded_samples": 2880000,
+        "decoded_pcm_sha256": "3cae79188f6570e2705ab0009e514b95cd548b3b6b9d7766cae74a79cd7c9b85"
+      }
+    ]
+  },
+  "BNU_Campus_Clean_4K.mp4": {
+    "sha256": "10f120e4fc0824fb7b1d0c7b5783f1e3e8729af08e9beed93d264b6643a1d456",
+    "audio": [
+      {
+        "language": "zho",
+        "enabled": true,
+        "channels": 2,
+        "name": "普通话 | Mandarin",
+        "original": "Master.wav",
+        "correlation_LR": [
+          0.9999264,
+          0.9999305
+        ],
+        "reference_samples": 2880000,
+        "decoded_samples": 2880000,
+        "decoded_pcm_sha256": "ba6558333e5bd1af3e61608b95e15bc5f4506413202b2dcfd74f18644f7c14f2"
+      },
+      {
+        "language": "zxx",
+        "enabled": false,
+        "channels": 2,
+        "name": "配乐与音效 | Music & effects",
+        "original": "MusicFX.wav",
+        "correlation_LR": [
+          0.9999416,
+          0.9999449
+        ],
+        "reference_samples": 2880000,
+        "decoded_samples": 2880000,
+        "decoded_pcm_sha256": "3cae79188f6570e2705ab0009e514b95cd548b3b6b9d7766cae74a79cd7c9b85"
+      }
+    ]
+  },
+  "BNU_Preview_1080p.mp4": {
+    "sha256": "103edc6545bafaca41e56df036e9a6049dd941c3ca6e663f37453c7aab1f0c7a",
+    "audio": [
+      {
+        "language": "zho",
+        "enabled": true,
+        "channels": 2,
+        "name": "普通话 | Mandarin",
+        "original": "Master.wav",
+        "correlation_LR": [
+          0.9999264,
+          0.9999305
+        ],
+        "reference_samples": 2880000,
+        "decoded_samples": 2880000,
+        "decoded_pcm_sha256": "ba6558333e5bd1af3e61608b95e15bc5f4506413202b2dcfd74f18644f7c14f2"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "frame": 73,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 1695,
+      "upper_image_mae": 1.7474,
+      "preview_mae": 0.9605
+    },
+    {
+      "frame": 177,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 2272,
+      "upper_image_mae": 1.4875,
+      "preview_mae": 0.7841
+    },
+    {
+      "frame": 327,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 1484,
+      "upper_image_mae": 0.3461,
+      "preview_mae": 0.8368
+    },
+    {
+      "frame": 424,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 1555,
+      "upper_image_mae": 1.1718,
+      "preview_mae": 0.8378
+    },
+    {
+      "frame": 608,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 2522,
+      "upper_image_mae": 0.4327,
+      "preview_mae": 1.2437
+    },
+    {
+      "frame": 650,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 2023,
+      "upper_image_mae": 0.3373,
+      "preview_mae": 0.8328
+    },
+    {
+      "frame": 786,
+      "lettering_expected": false,
+      "title_or_caption_pixels_above_34_at_960": 0,
+      "upper_image_mae": 0.0,
+      "preview_mae": 0.7601
+    },
+    {
+      "frame": 932,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 1619,
+      "upper_image_mae": 1.3427,
+      "preview_mae": 1.0746
+    },
+    {
+      "frame": 1001,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 1498,
+      "upper_image_mae": 1.3061,
+      "preview_mae": 0.7111
+    },
+    {
+      "frame": 1128,
+      "lettering_expected": false,
+      "title_or_caption_pixels_above_34_at_960": 0,
+      "upper_image_mae": 1.3405,
+      "preview_mae": 0.9804
+    },
+    {
+      "frame": 1240,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 2482,
+      "upper_image_mae": 1.355,
+      "preview_mae": 1.1218
+    },
+    {
+      "frame": 1379,
+      "lettering_expected": true,
+      "title_or_caption_pixels_above_34_at_960": 23448,
+      "upper_image_mae": 32.0155,
+      "preview_mae": 0.9028
+    }
+  ],
+  "subtitle_intervals_ms": [
+    [
+      3044,
+      4952
+    ],
+    [
+      5227,
+      9306
+    ],
+    [
+      12084,
+      15138
+    ],
+    [
+      15624,
+      18897
+    ],
+    [
+      24026,
+      27736
+    ],
+    [
+      37997,
+      40781
+    ],
+    [
+      40824,
+      42611
+    ],
+    [
+      49682,
+      53657
+    ]
+  ],
+  "location_caption_pixels": 688,
+  "fades": {
+    "1": {
+      "titled_mean": 0.0,
+      "clean_mean": 90.7
+    },
+    "1440": {
+      "titled_mean": 0.0,
+      "clean_mean": 106.382
+    }
+  }
+}

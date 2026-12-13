@@ -1,54 +1,46 @@
-# 木铎金声 · 京师广场
+# 风过木铎 · 北京师范大学海淀校园
 
-**多智能体协作的北京师范大学海淀校园三维重建** · Blender 5.3.1 · [English](README.en.md)
+[English](README.en.md)　·　**v2.0.0**　·　Blender 5.3.1　·　Cycles　·　60 秒，4K，24 fps
 
-[**下载完整场景**](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Jingshi-v1.0.0.zip)　·　[木铎单体](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Muduo-v1.0.0.zip)　·　[场景排布](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Layout-v1.0.0.zip)　·　[原始提示词](prompts/Initial.zh-CN.txt)
+[**下载已排好场景的 Blender 工程**](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU-Campus-v2.0.0.zip)　·　[观看 1080p 预览](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU_Preview_1080p.mp4)　·　[全部附件](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/tag/v2.0.0)
 
----
+![摄影机从京师广场升起，木铎和主楼同框](campus/preview/Film/11.jpg)
 
-![木铎、前主楼与后主楼同框的成片截帧](preview/cover.jpg)
+从木铎的铜面出发，穿过学堂、院门、图书馆和操场，最后回望北京。第二版把[第一版的京师广场](jingshi/README.md)扩展为连续的校园外景。十二个机位共用一套三维空间。移动摄影机后，仍能从侧面看见匾额的托架、校徽后面的石墙和树冠之间的街道。
 
-## 下载模型
+## 只想拿模型
 
-解压完整场景，用 Blender 打开 `BNU_Jingshi.blend`。跳到第 **556** 帧看木铎与主楼，第 **1440** 帧看广场全景。贴图与声音已内嵌。只用一件模型时，下载对应的独立包，通过「文件 → 追加 → Collection」导入。GitHub 自动生成的 Source code 包只含仓库文件。
+1. 下载 **BNU-Campus-v2.0.0.zip**，解压后打开 `BNU_Campus/BNU_Campus.blend`。贴图和五条声音已打包。打开工程无需插件、AI 服务或单独的素材包。
+2. 跳到第 **66** 帧看木铎，第 **198** 帧看京师学堂，第 **443** 帧看图书馆，第 **1272** 帧看广场与主楼。按小键盘 **0** 退出相机，建议先用实体模式浏览。
+3. 只取单件时，在自己的工程中选择 **文件 → 追加 → BNU_Campus.blend → Collection**，例如 `01 | Muduo`。保留副本再编辑。
 
-[全部发行附件](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/tag/v1.0.0) · [SHA-256 校验清单](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/SHA256SUMS.txt) · [使用指南](docs/Use.zh-CN.md)
-
-| 发行附件 | 内容 |
-| --- | --- |
-| [BNU-Jingshi-v1.0.0.zip](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Jingshi-v1.0.0.zip) | 完整工程。木铎、主楼、京师广场、绿地、邻楼、天空、灯光、两条声音、九台相机和总图 |
-| [BNU-Muduo-v1.0.0.zip](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Muduo-v1.0.0.zip) | 木铎独立包。已居中，正面向东 |
-| [BNU-MainHall-v1.0.0.zip](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-MainHall-v1.0.0.zip) | 前后主楼、网架、入口和两翼 |
-| [BNU-Outdoor-v1.0.0.zip](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Outdoor-v1.0.0.zip) | 22 个可追加的植物、自行车和远景行人集合 |
-| [BNU-Layout-v1.0.0.zip](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Layout-v1.0.0.zip) | 中英文总平面图、整个布景俯视图、对象坐标、矩阵和相机轨迹。查看不需要 Blender |
-| [BNU-Rebuild-v1.0.0.zip](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v1.0.0/BNU-Rebuild-v1.0.0.zip) | 从代码重建才需要的四份外部材质与天空输入、两份 WAV |
-
-| 木铎 | 主楼 | 室外配景 |
+| 木铎字缘 | 京师学堂匾额 | 图书馆镂空校徽 |
 | --- | --- | --- |
-| ![木铎](preview/BNU_Muduo.jpg) | ![主楼](preview/BNU_MainHall.jpg) | ![室外配景](preview/BNU_Outdoor.jpg) |
+| ![紫铜篆字的弧肩与回落](campus/preview/Profiles51/02.jpg) | ![匾额侧面与托件](campus/preview/Profiles51/06.jpg) | ![透过金属环的石材墙缝](campus/preview/Profiles51/08.jpg) |
 
-## 场景排布
+## 下载与复现
 
-![从 Blender 直接渲染的正交总图、14 个定位点和 9 条镜头路径](layout/Plan.zh-CN.png)
+| 选择 | 大小 | 内容 |
+| --- | ---: | --- |
+| [校园模型](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU-Campus-v2.0.0.zip) | 869 MB | 可独立打开的场景，含总图、相机、动画与内嵌资源 |
+| [总平面与轨迹](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU-Layout-v2.0.0.zip) | 8.5 MB | 两张正交图、双语分区图、道路与逐帧机位数据 |
+| [制作资料](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU-Production-v2.0.0.zip) | 1.01 GB | 源码、重建输入、五条 WAV、字幕、1080p 预览、93 段试片及离线对比页 |
+| [4K 正片](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU_Campus_4K.mp4) · [4K 无字版](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/download/v2.0.0/BNU_Campus_Clean_4K.mp4) | 540 / 487 MB | 两版都可切换普通话混音和音乐音效。无字版可配[中文字幕](campus/captions/Wind.zh-Hans.srt)或[英文字幕](campus/captions/Wind.en.srt) |
 
-[原尺寸总图](layout/Plan.zh-CN.png) · [布景全貌](layout/Set.jpg) · [14 个定位点](layout/anchors.csv) · [场景对象](layout/objects.csv) · [相机逐帧坐标](layout/cameras.csv)
+GitHub 的 **Source code** 自动归档仅含仓库内容。模型与制作资料可以分别下载。解压制作资料，打开 `Index.html` 查看随影片移动的相机、分段听辨旁白，打开 `Review.html` 逐帧比较试片。需要全套离线链接时，合并两个 ZIP 的 `BNU_Campus` 目录，将两份 4K 文件原名放在 `Index.html` 旁。可用 [SHA-256](campus/SHA256SUMS.txt) 校验下载。
 
-原点在圆形地雕中心，X 向东，Y 向北，单位为米。模型依照校园图与公开影像推估。外景包括木铎正反面、前庭和檐下结构。碑面小字、植物位置与周边建筑存在近似，远处街区仅作配景。本项目为独立研究，与校方没有隶属或背书关系。
+## 场景与制作
 
-## 从一条提示词到九个镜头
+[![北朝上的海淀校园正交渲染](campus/preview/Plan_Campus.jpg)](campus/review/Site.zh-Hans.svg)
 
-项目从一条中文提示词开始。三个 AI 子代理分别搭建木铎与南门、主楼、植物与配景。OpenAI Codex 把这些模型放进同一个以米为单位的场景，安排摄影机、合成画面并组织复核。十轮试片记录了如何发现镜头穿树、背铭过暗和檐口切边等问题。
+- [分区图](campus/review/Site.zh-Hans.svg) · [京师广场及周边](campus/preview/Plan_Jingshi.jpg) · [1,440 帧相机坐标](campus/review/cameras.csv) · [镜头表](campus/review/shots.json)
+- [最初的提示词](campus/prompts/Initial.zh-CN.txt) · [校园版创作要求](campus/prompts/Campus.txt) · [工具、软件配置与复现步骤](campus/Rebuild.txt) · [源码](campus/src)
+- [迭代记录](campus/Iterations.txt) · [评审办法](campus/review/Acceptance.txt) · [工程重开检查](campus/review/scene.json) · [视频检查](campus/review/editions.json)
 
-60 秒的 4K 漫游使用九台相机。你可以自由换机位，也可以从脚本重新生成场景。打开工程和执行重建脚本都无需 AI 账户。
+模型以米为单位，原点位于京师广场圆形铺地中心。X 向东，Y 向北，Z 向上。主景侧重外立面，远景和室内有简化。位置、尺寸、隐蔽接点来自公开资料与影像估算，不能用作测绘、导航或施工依据。片中使用合成旁白，评审含 AI 参与。此为个人三维创作，未经校方委托或背书。
 
-- [中文首条提示词原文](prompts/Initial.zh-CN.txt) · [英文翻译](prompts/Initial.en.txt)
-- [资产追加与复位](docs/Use.zh-CN.md) · [工具版本、参数与重建命令](docs/Build.zh-CN.md) · [配置 JSON](config/production.json)
-- [十轮修改与试片对照](docs/Process.zh-CN.md) · [Blender 脚本](src/) · [资产导出工具](tools/)
+## 使用与署名
 
-## 许可与署名
+可授权的原创模型、动画、文档与提示词采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)，代码采用 [GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt)。使用时保留[项目名和仓库链接](SOURCE.txt)、许可链接及改动说明。影片、配乐、合成声音、校徽、原雕塑、题字和第三方素材等的权利边界见[许可](LICENSE.txt)与[制作来源](campus/Credits.txt)。
 
-本项目可授权的原创模型和文档使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，允许署名后改编和商用。代码单独采用 [GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt)。署名请写《木铎金声 · 京师广场》项目，附来源仓库网址和许可链接，并说明修改。
-
-原雕塑、题字、学校标识、国旗及音乐素材有各自的权利或使用边界。含钢琴的音轨请保留 Alexander Holm 的采样署名。使用前请阅读[许可范围](LICENSE.txt)和[第三方说明](NOTICE.txt)。
-
-[项目来源 / Project source](https://github.com/Xiang-Sanshan/bnu-jingshi-blender)
+[旧版 v1.0.0 发行页](https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/tag/v1.0.0)仍有第一版的独立木铎、主楼和配景包。旧版源码保存在 [jingshi/](jingshi/)，校园版位于 [campus/](campus/)。

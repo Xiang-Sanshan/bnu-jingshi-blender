@@ -1,0 +1,32 @@
+﻿[Script Info]
+Title: 风过木铎 | A Lesson Remembered
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 3840
+PlayResY: 2160
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speech,Microsoft YaHei,88,&H00EDF8FC,&H00FFFFFF,&H860E0B09,&H50080705,0,0,0,0,100,100,6,0,1,2.4,2,2,128,128,119,1
+Style: Main,STKaiti,231,&H00DBF1F8,&H00FFFFFF,&H760D100F,&H64080604,0,0,0,0,100,100,22,0,1,1,2,5,5,5,0,1
+Style: Latin,Garamond,50,&H00DDF0FA,&H00FFFFFF,&H820E0C0A,&H70070704,0,0,0,0,100,100,12,0,1,1,1,5,5,5,0,1
+Style: Colophon,STSong,53,&H00B9E0ED,&H00FFFFFF,&H89080605,&H73060503,0,0,0,0,100,100,11,0,1,1,1,5,5,5,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.51,0:00:05.29,Main,,0,0,0,,{\pos(822,276)\fad(950,640)\blur1.22\1c&HDBF1F8&\bord1.3\shad2.2\fs203}风过木铎
+Dialogue: 0,0:00:00.85,0:00:05.14,Latin,,0,0,0,,{\pos(818,428)\fad(880,620)\blur1.22\fs54\fsp8\1c&HDBF1F8&\bord1.3\shad2.2}A LESSON REMEMBERED
+Dialogue: 0,0:00:05.87,0:00:10.87,Speech,,0,0,0,,{\pos(419,192)\fad(535,694)\blur1.22\an5\fsp5\fs66\bord3\shad2\3a&H72&}今日  ·  海淀校园
+Dialogue: 0,0:00:03.04,0:00:04.95,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}一九零二年的冬天
+Dialogue: 0,0:00:05.23,0:00:09.31,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}京师大学堂师范馆在北京景山东街开学了
+Dialogue: 0,0:00:12.08,0:00:15.14,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}师大的校门，曾经开在和平门外
+Dialogue: 0,0:00:15.62,0:00:18.90,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}上世纪五十年代，又开到了北太平庄
+Dialogue: 0,0:00:24.03,0:00:27.74,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}要找这几座校门，一张北京地图就够了
+Dialogue: 0,0:00:38.00,0:00:40.78,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}可一代代从这里走出去的老师
+Dialogue: 0,0:00:40.82,0:00:42.61,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}后来都在哪儿教书呢？
+Dialogue: 0,0:00:49.68,0:00:53.66,Speech,,0,0,0,,{\fad(95,108)\blur.72\shad3}要找他们，就得慢慢铺开一幅中国地图
+Dialogue: 0,0:00:55.90,0:00:59.94,Main,,0,0,0,,{\pos(1935,1019)\fad(770,725)\blur1.22\fs219\fsp29}北京师范大学
+Dialogue: 0,0:00:56.22,0:00:59.85,Latin,,0,0,0,,{\pos(1928,1201)\fad(780,668)\blur1.22}BEIJING NORMAL UNIVERSITY
+Dialogue: 0,0:00:56.93,0:00:59.76,Colophon,,0,0,0,,{\pos(1922,1927)\fad(770,575)\blur1.22\fsp7\fs47}数字重建  ·  非官方作品

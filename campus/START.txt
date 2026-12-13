@@ -1,0 +1,14 @@
+风过木铎   /   A LESSON REMEMBERED     v2.0.0
+https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/tag/v2.0.0
+
+选择所需附件。各 ZIP 可独立解压，公共文件相同。
+• Campus 含已排布的 BNU_Campus.blend，贴图和声音已打包。用 Blender 5.3.1 打开，按小键盘 0 切换视角。第 66 帧为木铎，第 443 帧为图书馆，第 1272 帧为广场与主楼。向其他工程追加物体时选择 文件 → 追加 → Collection。
+• Layout 只看总图与数据用。打开 review/Plan_Campus.jpg 或 review/Site.zh-Hans.svg，北朝上。无需安装 Blender。其内容也收录在 Campus 和 Production。
+• Production 含源码、重建输入、分轨、字幕和试片。解压后用浏览器打开 Index.html 或 Review.html。可以直接看 1080p 预览和试片。需要完整离线浏览时，合并两个包中的 BNU_Campus 文件夹，将单独下载的 BNU_Campus_4K.mp4 和 BNU_Campus_Clean_4K.mp4 原名放在 Index.html 旁边。
+• 这是按公开资料估算的外景，部分内部结构、配景与人群为创作处理。制作记录和评审含 AI 参与。署名见 SOURCE.txt，使用范围见 LICENSE.txt 和 Credits.txt。
+
+Pick the downloads you need. ZIPs extract independently and shared files are identical.
+• Campus contains BNU_Campus.blend with packed textures and audio. Open in Blender 5.3.1. Use Numpad 0 to leave the camera view. Try frames 66, 443 and 1272 for the Muduo, library and square. To reuse a collection, choose File → Append → Collection.
+• Layout contains maps and data. Open review/Plan_Campus.jpg or review/Site.en.svg, with north at the top. Both Campus and Production include this material.
+• Production contains source code, build inputs, audio stems, captions and test footage. Extract it and open Index.html or Review.html for the included 1080p preview and comparison player. For all offline links, merge the two BNU_Campus directories and put both standalone 4K files beside Index.html under their original names.
+• This exterior study uses public references and estimated dimensions. Interiors, setting and people involve artistic interpretation. AI assisted production and review. See SOURCE.txt, LICENSE.txt and Credits.txt for attribution, scope and credits.

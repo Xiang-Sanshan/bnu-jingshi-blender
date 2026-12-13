@@ -1,0 +1,358 @@
+风过木铎   /   A LESSON REMEMBERED
+摄影、动画与声音审片记录   /   SHOT AND SOUND REVIEW LOG
+
+观片说明   /   Reading the results
+
+全片是数字重建。以下“偏实拍”描述评审看画面时的判断，不代表片源为现场拍摄。评审为独立 AI 子代理。动态试片按镜号拆分，每条保留连续 24 帧。评审可以看一秒内不同时间点的抽帧和局部放大，未提供场景构建方法或前一位评审的结论。分数是主观的十分制，来自不同评审的分数不能直接当作同一把量尺。有些 7.5 分的反馈仍然偏合成，记录保留了这些分歧。声音、文案和录音另行评审。旁白词句和时间线在 review/spotting.json。完整试片索引和校验值在 review/Iterations/manifest.json。
+
+Every image is a digital reconstruction. “Leans live action” describes an impression of the images. Independent AI reviewers were given separate 24-frame test clips without the scene method or the preceding judgement. They could sample successive frames and enlarge details. The scores are subjective ratings out of ten from different reviewers. A 7.5 can still come with a synthetic verdict. These are short tests and cannot certify the entire film or the accuracy of the architecture. Composition, script and spoken delivery were assessed separately. See review/spotting.json for dialogue and review/Iterations/manifest.json for the test files and hashes.
+
+01   镜头的建立   /   Establishing the camera
+
+R01　首轮十二个机位中，京师学堂的匾额受遮挡。玻璃反光偏硬，旗帜画面缺少可对照的树冠，高处看城市边缘太空。雾色在阴影处泛棕。
+The twelve first positions exposed an obstructed sign, hard glass, missing foliage in the flag composition, empty urban edges and brown haze in shadows.
+
+R02　同一场景里比较 54 个机位，把镜头移出树冠和雨棚。区分低机位横移、跑道跟拍、远处俯拍，检查窗洞与屋檐遮挡变化。
+Compared 54 positions. Moved through clear space outside tree crowns and overhangs. Separated low lateral moves from tracking and aerial views, checking occlusion at windows and eaves.
+
+R03　十二镜各查首、中、末帧，另出八张原生 4K 静帧。调整木铎铭文和入口取景，补远景楼群。清晰度提高后，杉树轮廓、街道断缝、人物姿态和微距精度问题更明显。
+Checked 36 boundary and middle frames and eight UHD stills. Reframed inscriptions and entrances and filled the horizon. High resolution exposed triangular conifers, disconnected street edges, stiff figures and numerical jitter at macro scale.
+
+R04　又试 54 个角度，含街道和路口。复查京师学堂路口的实拍及校图，把晨曦路止于京师路，教七楼南侧道路在北面错开约 30 米。重做路口圆角、过街线、停车带和路缘。为近景雪松增加分层细枝，减弱浮雕过亮的金属反射，改用局部坐标构造微距几何。
+Another 54 views included streets and intersections. The approach beside Jingshi Academy became a T junction with the east branch offset to the north. Rebuilt radii, crossings, bays and kerbs. Refined cedar shoots, metal reflections and local coordinates for the macro geometry.
+
+R05　改为从长影上方拍跑步，调整主楼透视关系、天空和远处空气。改造图书馆入口、标识、花园与幼苗。双操场拆成两处独立场地，共用看台。再核查 36 个首、中、末帧。
+Used a higher running camera over long shadows, refined the Main Building view, sky and aerial perspective, and revised the library, gardens and seedling. Rechecked the two tracks, their shared stands, and 36 camera samples.
+
+02   连续试片   /   Motion tests
+
+R06　第一次整组动态试拍。下表的“实”表示偏实拍，“合”表示偏合成或有明显合成疑点。每段对应 R06 下同编号的 MP4。
+First complete set. “Live” means that a shot looked plausible as live action. “CG” includes mixed verdicts with specific synthetic cues. See the corresponding MP4 under R06.
+
+01　实 / Live   8.0　金属反光、树叶和视差成立，浮雕边过于工整。Reflections, leaves and parallax read well. Pristine edges.
+02　合 / CG     6.5　门厅玻璃结成深绿色平板。Glass read as a flat green panel.
+03　合 / CG     3.5　前景面孔和背包僵硬，窗帘相同。Rigid figures, bags and repetitive curtains.
+04　实 / Live   8.5　玻璃后有室内纵深，上层窗反光可信。Convincing room depth and sky reflection.
+05　合 / CG     7.0　花丛有重复，水面太黑。Repeated flowers and overly dark water.
+06　合 / CG     6.5　叶脉过粗，子叶切面和静止水珠不自然。Heavy veins, cut-looking cotyledons and a fixed drop.
+07　实 / Live   7.5　步态和长影可信，小臂略硬。Stride and shadow sell the shot. Some forearm stiffness.
+08　实 / Live   8.0　围网、看台投影和空气透视相互支持。Fences, stand shadows and distance work together.
+09　合 / CG     5.0　旗像橡胶，波纹周期明显。The flag looked elastic and periodic.
+10　合 / CG     7.0　行人脚底和地面缺少接触感。Foot contact lacked weight.
+11　实 / Live   8.0　树叶、停放车辆与摄影机视差可信。Foliage, parked cars and camera parallax work well.
+12　合 / CG     5.0　几乎一样的平屋顶、空街和背景体块。Repetitive roofs, empty streets and blocky context.
+
+R07　京师学堂补入口照明、反射和玻璃后的空间，02 复审偏实拍 8.5。03 改窗帘和前景动线后 6.5，低灌木仍重复。05 改水面和花床后 6.5，背景窗过黑。06 改叶片和水珠后 7.5，子叶仍光滑。10 的行人相似，降至 5。
+Entrance lighting, reflected surroundings and a real vestibule brought 02 to 8.5, leaning live action. New curtains and blocking left repeated shrubs in 03 at 6.5. The garden still had dark background windows at 6.5. Leaf shapes and moving drops brought 06 to 7.5, with smooth cotyledons. Repeated walkers reduced 10 to 5.
+
+R08　去掉旗面过分均匀的行波。以每秒 96 步的位置约束求解重力、牵引、剪切、经纬拉伸和受风阻力。旗边有回折和厚度，星图与缝线随布料变形。09 复审偏实拍 7.5，旗梢仍稍硬。扩充住宅群、停车和屋面设施后，12 得 5.5，仍能认出重复。
+Switched to a 96 Hz driven position-based cloth solver with gravity, drag and structural and shear constraints. Added a turned hem and print coordinates attached to the fabric. Shot 09 reached 7.5, leaning live action, with a slightly stiff tip. Housing, parking and rooftop equipment took 12 to 5.5. Repetition remained apparent.
+
+R09　03 分层布置灌木后 6.5，松枝仍显规则。05 加旧长椅和窗后结构后 6.5，红枫有复制感。06 增加叶面褶皱和叶柄连接后 7.5，石粒偏亮。10 换角度后 7.5，仍需检查脚影。
+Layered shrubs in 03 exposed regular pine sprays at 6.5. Aged seating and deeper windows in 05 left repeated maples at 6.5. Wrinkles and better petioles in 06 still left shiny grit at 7.5. Changed framing in 10 reached 7.5 with remaining ground contact concerns.
+
+R10　比较 32 个高位角度，改用偏暖侧逆光和不同距离的空气透视。12 复审偏实拍 8，远处仍有相近的楼型。10 更换太阳方位后，部分投影接近与视线重合，且有人走入草坪，降至 6。复查 03 的取景。
+Compared 32 elevated angles. Warm glancing light and more separation in depth brought 12 to 8, leaning live action. Distant forms still repeat. In 10 the sun foreshortened shadows and a pedestrian crossed the lawn. The score fell to 6. Also tested the framing of 03.
+
+R11　主楼反向换机位、提高视点并改太阳方位，脚影更清楚，10 复审偏实拍 8。随后拉开两位相似人物的衣色和位置。03 加窗机、门锁、告示和院灯后 7，暗玻璃仍实。05 换用多种枫树后 7，池壁太新。06 改碎土、裂纹、子叶表皮和细毛，复审偏实拍 8，背景草叶偏直。
+Reversed and lifted the camera and shifted the sun in 10. Visible shoe shadows took the result to 8, leaning live action. Clothes and positions of two similar walkers were then differentiated. Added hardware, air conditioners, notices and a lamp to 03 at 7. Varied maples in 05 at 7, with a clean pool edge. Soil cracks, broken clods and fine seedling hairs brought 06 to 8, leaning live action.
+
+R12　03 斜向横移，墙上开出 62 个窗洞，补草地，7 分的主要疑点转到门扇的整块暗色。05 做水线沉积和磨旧池沿后 7，喷流显乳白。
+Cut 62 real window openings, planted turf and shifted to a diagonal move in 03. At 7 the attention moved to the dark door panes. Waterline deposits and worn coping in 05 left the opaque jets as the main concern at 7.
+
+R13　03 搭出玻璃后的门厅，6.5 分，亮白灯板边缘过硬。05 改细折射水柱和溢水，7.5 分，扫过时已有实拍感，放大仍能看出两棵树的白漆边缘相似。第一、二镜以此版场景出原生帧。
+Built a vestibule behind the glass in 03. Hard white panels drew attention at 6.5. Narrowed the refractive jets and spill in 05. At 7.5, it looked plausible in motion but the limewash profiles still matched. Native shots 01 and 02 use this stage.
+
+R14　03 加灯具格栅和遮挡，调整色温与玻璃反射，补台阶磕损。05 单独生长一棵斜向老树，改另一棵的尺度和涂白。重新检测所有道路三角形，发现停车铺装在乐育二楼下重叠约 338 平方米。将车位调整至楼北。将人行面沿楼座裁开并复测。
+Added louvres, adjusted interior light and glass and chipped the edges of steps in 03. Gave 05 a separate leaning tree with different bark and limewash. Testing pavement triangles revealed about 338 square metres of parking under Leyu Building 2. Moved the spaces north of the building, clipped the footways at the foundations and retested the whole surface.
+
+R14 两位盲审各给 7 分，仍偏合成。门上玻璃里出现了整齐的白块。花池上方有水花，底部的灰色轮廓却不动。
+The two reviews gave 7 each, leaning synthetic. The door glass still contained hard white patches. Spray changed at the top but the grey base of the fountain held still.
+
+R15　复查 14 个备选角度。四合院灯具改成长条光源并藏入格栅，减弱反光，改变上悬窗开度。摄像机从院子西侧缓慢接近带铜锁的红门。喷泉中心撤掉整块水壳，建立九股细流，水压随时间起伏。水珠离开水束后按初速度和重力运动，各组采用 17、19、23 帧的不同周期。路面另加粗骨料、灌缝、沥青修补、局部磨损和反射粗糙度差异，校道路口的行人移至路侧。
+Tested 14 further angles. Narrow sources now sit inside the light housings. Varying upper panes and a slow move from the west bring the red door and brass hardware into view. Replaced the solid central water envelope with nine pulsing streams. Droplets travel under gravity with their own launch velocities. Groups have different 17-, 19- and 23-frame cycles. Street surfaces gained aggregate, sealed cracks, maintenance patches, worn paint and changes in roughness. Walkers at the junction moved toward the road edges.
+
+R15 两段各得 7 分。评审指出门牌横在能开启的窗扇上，水流的落点和两排花的姿态相近。
+Both clips scored 7. The sign appeared to obstruct the casements. The spill trajectories and the flanking flower beds read as repeated patterns.
+
+R16　门牌缩小，四处锚固在窗下实墙，窗内加陶盆和绿植。喷流增加缺口、偏心出水和不同落距，减少静止的溅水点。打散花株的朝向和生长量，换到斜侧俯身靠近水池的镜头。两段各得 7.5，评审仍倾向合成。门玻璃呈大块深色，花池左后方行道树分叉相似。
+Resized the enamel plate, anchored it to masonry below the sill, and added indoor plants. Staggered discharge and offsets at the fountain lip, varied plant orientation and growth and moved to a descending oblique shot. Both tests reached 7.5, still leaning synthetic. Door glass remained dark and the trees beyond the left edge of the pool forked at similar heights.
+
+R17　右扇门绕真实铰轴向外打开，透过门洞可见磨石地坪、脚垫、扶手和内墙布告。左扇玻璃后加纸张。用摄影机投影定位花池后方同一排的四株树，改树种、倾向、分枝、树距和高度。门牌、盆栽、开门状态与布告为美术设计，未找到能确定该门具体样式的同期正面照片。
+Swung the right leaf about its actual hinge to reveal terrazzo, a mat, a rail and posted notices. Added paper behind the left leaf. Camera-space measurements identified four similar trees beyond the fountain. Changed species, lean, branching, spacing and height. The plate, plants, open door and notices are art direction. The precise doorway design could not be confirmed in a contemporary frontal photograph.
+
+R17　03 得 7，05 得 7.5，仍偏合成。左窗偏灰，门内纸张用整齐横线模拟段落，在近景中仍能辨认。水流像带子，溅水处缺少明显波纹，背景花丛偏齐。请另一位评审同时检查了镜头投影、灯具位置和流体动画代码。
+Shot 03 scored 7 and 05 scored 7.5, still leaning synthetic. The left window was grey and the notice lines were visibly simplified. The lip streams looked like ribbons, impacts lacked ripples and planting was too uniform. A further cinematography review examined projections, lights and animation code.
+
+R18　在 22 个新增机位试片后，检查发现北楼连续的基座和窗下墙穿入门洞，天花灯被格栅遮住。重建门洞两侧和约 4.6 米深的房间，补书架、窗边植物、灯光以及能读出标题的告示。门扇开至 65.6°，补另一侧的把手。按摄影视角试用 51 毫米镜头，避免前景切断门板。水池改用 72 毫米，升高末段机位，把池沿收回构图。改变莲瓣正面和水珠斜后的照明，调整花床株高。水面增至 384 × 140 顶点的环状网格。校正正弦和余弦的权重，消除水纹向心倒流，在各股水的落点加向外传播的局部波源。
+After 22 extra camera tests, inspection found a continuous plinth and spandrel crossing the entrance and lights inside the housing. Opened a full passage and built a side room about 4.6 m deep with bookshelves, plants and lighting. Set real lettering on both notices. Opened the door to 65.6 degrees, fitted the reverse handle and tested a 51 mm lens. A 72 mm view kept the pool rim in frame. Raised the camera at the end, added fill and edge light, varied plant heights and rebuilt the annular water grid at 384 by 140 vertices. Corrected reversed harmonic weights. Individual ripples now propagate away from each impact.
+
+R18　03 的评审给 7，05 给 7.5。左窗仍然偏灰，窗后书脊和台阶磨痕相似。喷泉远侧有一片平滑的草地，花木根部与草地交接生硬。
+Shot 03 scored 7 and 05 scored 7.5. The window, book spines and chips along the steps looked repetitive. A smooth patch of grass had an abrupt boundary with the flower beds.
+
+R19　室内书籍单独改变厚度、字号标签比例和深浅，重新布置窗外反射、翻开的上悬窗与台阶表面。移除穿过外墙的地板边缘。为牡丹园增加六片有阵风响应的林下草本，花株根部有起伏的覆土和枯叶。两段均为 7.5，仍偏合成。评审注意到规则的三角形磕痕、灰绿玻璃，以及莲花石材上缺少湿润反光。
+Varied book dimensions and spine markings, revised glazing, open panes and step wear, and trimmed a protruding floor. Six new areas of moving grass join uneven soil and leaf litter at the planting edges. Both tests scored 7.5 and leaned synthetic. Reviewers flagged triangular chips, grey-green glass and a lack of wet highlights on the stone lotus.
+
+R20　把台阶磨损改成不规则的骨料脱落。开启一扇侧窗，镜头从树下横移，让前后层的枝叶、路灯与院门产生视差。莲瓣表面将晶粒、局部深色水渍、薄水膜和水珠分别控制，在斜逆光中拍摄红枫和园路，改变人工漫反射补光方向。
+Reworked chips into irregular aggregate loss and opened a side casement. The camera travels beneath trees to separate nearby leaves, the lantern and the doorway. Stone grain, dark water stains, a thin film and beads provide distinct reflective details on the petals. The garden was reframed down a backlit path with red maples and adjusted bounce light.
+
+R20　05 获 8 分，偏实拍。评审认为花枝在前景掠过的视差和喷泉水花自然，红枫的亮斑仍有相似之处。03 获 7.5 分，偏合成。重新构图让旧版平板长椅的靠背和椅脚过于显眼。
+The flower parallax and changing spray brought 05 to 8, leaning live action. Bright spots on two maples still looked similar. Shot 03 at 7.5 still leaned synthetic. The wider view exposed the old blocky bench.
+
+R21　四合院长椅改为铸铁曲线支腿、横撑、弧形扶手、后倾靠背、圆角油木条和金属沉头件。木色、木纹、缺漆处和落叶改变了靠背与地面的层次。路灯沿座椅移至左侧，减少灯柱在横移时偏巧把门洞挡住的时间。
+Rebuilt the quadrangle seating with curved cast feet, braces, hoop arms, sloping backs, rounded oiled slats and inset fasteners. Changed grain, wear and fallen leaves around the seats. Moved the lamp along the seating bay to reduce the time it masked the doorway.
+
+R21　03 复审仍为 7.5，偏合成。长椅不再是最先露馅的细节。评审放大后指出，一排相似的灰绿色玻璃、倒影层次和窗台边缘仍像效果图。
+The bench was no longer the first giveaway. At 7.5, the reviewer still leaned synthetic, pointing to the gray-green windows, limited reflections and uniformly sharp sill edges.
+
+R22　改变玻璃反射强度、粗糙度和面内起伏。实做可见的百叶帘片、拉绳和底杆，把相邻窗扇转到不同角度。把统一窗台换成截面沿长度变化的浇筑件，加入返碱、雨痕和局部骨料脱落。
+Varied the reflectivity, roughness and broad ripples of the glass. Modelled curved Venetian blind slats, cords and bottom rails. Opened neighbouring casements to different angles. Recast each sill with a changing cross section, efflorescence, runoff and local spalling.
+
+R22　03 复审 7.5，偏合成。第一处疑点变成了长椅和台阶相对旧墙显新。外机格栅在放大后过于简化。
+The new sample of 03 still leaned synthetic at 7.5. The seat and stairs looked new beside the old wall. The condenser grille looked sparse at larger size.
+
+R23　把五级台阶分成 25 块石材。踏面在常走的一侧下凹，立面有沉积、缺口和独立拼缝。加砌斜压顶，两边接入台阶。椅背漆面沿木纹褪色和剥落。外机增加密圈格网和铭牌。改用 69 毫米镜头，让注意力落在跨入院门的那几步。
+Split the five steps into 25 stones. Hollowed the treads more under the open door leaf and broke up the risers with joints, mineral marks and chips. Built sloped coping over the cheek walls. Applied a worn, grain-dependent varnish to the benches. Increased the ring count on the condenser and added label detail. A 69 mm lens favours the last steps into the hall.
+
+R23　03 复审 7.5，偏合成。灯影、暗部和前景视差可信。二楼盆栽的尺寸、枝叶和摆位雷同。
+At 7.5, the reviewer found the light, shadow and motion persuasive but leaned synthetic on seeing repeated silhouettes of potted plants upstairs.
+
+R24　清空连续摆放的盆栽。按不同房间的窗扇和帘高，分散放置垂藤、窄长叶和莲座形植株。花盆的陶色、直径、比例不同，枝节和叶片曲率单独生成。保留若干空窗台，纠正阅览室花盆底面的高度。
+Removed the repeated plants. Set out vines, strap leaves and rosettes to suit the available sills and shade heights. Changed vessel glazes, diameters and proportions. Generated individual bends along the blades and internodes. Left several sills empty and seated the study pot on the sill.
+
+R24　03 获 8 分。评审认为整体有可信的实拍感，来源判断仍稍偏合成。门旁打开的窗扇反射太弱，接近空框。
+At 8, the sample looked credible in motion. The open sash beside the door lacked a clear reflection and appeared empty, so the reviewer leaned slightly synthetic.
+
+R25　把书房窗扇的开角由约 43° 收至 19°，加强可见玻璃对庭院的反射。增加角码、铆钉、旧油灰、滴水边和门框剥蚀，软化窗扇和立柱边角。稍微降低摄影机、改变横移起点和太阳方位以追踪反光。
+Closed the study casement from about 43 to 19 degrees for a clearer courtyard reflection. Added corner braces, fasteners, aged putty, drip edges and wear on the jamb. Rounded frame edges. Lowered the rig slightly and adjusted its path and the sun azimuth to follow the reflection.
+
+R25　03 复审 7.5，偏合成。整体有可信实拍感，主要疑点为藏书像整齐的色块，弱反光让书架看着像布景。
+The sample at 7.5 seemed credible at normal speed. On closer viewing the shelf appeared arranged in blocks of colour with weak reflections, tipping the judgement toward synthetic.
+
+R26　补书封、书页、书标、厚度差、水平叠书和深浅不齐的书脊。微调书桌照明与相邻固定窗的反射。换到庭院中另一侧、林荫下和中心步道等 20 个位置试拍，见 Lens。
+Added bindings, pages, spine labels, stacks and uneven rows of books in varying thicknesses. Adjusted study lighting and reflections in the fixed glazing. The Lens sheet covers 20 more views from the far side of the garden, the trees and the central path.
+
+R26　选西侧树荫和 114 毫米镜头。03 复审 7.5，偏合成。新角度暴露了原先正面看不到的缺口，门洞内侧的浅色墙停在 1.225 米，下面缺一段接地构造。评审也认为门后暗部太平。
+With a 114 mm lens under the western trees, 03 scored 7.5 and leaned synthetic. The oblique view revealed the pale inner return ending at 1.225 m. The reviewer spotted both the gap below this wall and a flat, dark patch beyond it.
+
+R27　补到过厅地面以下的连续门洞内墙，转角设木门套、线脚和石踢脚。侧窗改成有合页、木框和半开横帘的采光窗，补侧墙通气格、扶手和室内间接光。
+Ran the jambs below the vestibule floor, turned the casing, mouldings and stone skirting around the masonry return. Added hinges, rails, partly drawn blinds, transfer grilles and more light to the corridor.
+
+R27　03 复审 7.5。门洞的缺口已经消失。评审认为门板太齐，百叶下沿齐平，白色水垢重复。窗后本来是一套通宽百叶，从室外看，像三个同步升降的短帘。
+The gap disappeared. At 7.5, 03 still leaned synthetic. The panel edges were too crisp, the steps had repeated pale marks and a single full-width blind looked like three identical smaller shades through the mullions.
+
+R28　右侧分别制作三套拉帘、独立升降绳和不同倾角的帘片。改木门旧漆的粗糙度、半圆木压边、下角和护板磕碰。按不连续的沉积分布减弱重复的泛白。微调日照方向。
+Built three blinds with separate draw cords, blade angles and drop lengths. Varied paint roughness and built rounded beading, wear around the lower corners and a chipped kick plate. Broke up the mineral streaks across the stair and adjusted the direction of daylight.
+
+R28　03 获 8 分，评审认为可当作实拍空镜，但仍略偏合成。侧角度令红门后方的侧窗、墙裙和门套挤在同一片暗部，过厅缺少纵深。
+The reviewer gave 03 an 8 and considered it a credible live-action insert but leaned slightly synthetic because the oblique view compressed the side window, jamb and panelling into a single dark patch.
+
+R29　过厅按照底层标高做八级楼梯、两侧栏杆、楼梯平台、高窗格、盆栽和窗下漫反射。摄影机沿两排绿化之间横移，视线穿过门洞到后窗。楼梯是为交代空间所作的推定，未取得本楼室内图纸。
+Built an eight-step flight, railings, landing, clerestory glazing, potted plants and window fill. The track between planted beds now looks through to the rear window. This interior is a plausible interpretation without access to the building's plans.
+
+R29　03 复审 7.5，偏合成。斜阳和枝叶视差可信，右窗的暗部和几乎全透明的门玻影响了判断。
+At 7.5, the sun and parallax convinced the reviewer. Flat shadow in the right window and unusually transparent door glazing still suggested a synthetic shot.
+
+R30　院内东侧分三处补进小乔木，让树冠高低相间。门扇增加玻璃外层反射，重新平衡百叶窗上的反射与透射。室外反射全部来自同一座三维院落。楼梯平台的盆栽增加叶片曲率和朝向差异，降低高窗的间接光。
+Added three younger trees among the mature crowns on the east side of the garden. Changed the reflective layer on the entrance and the transmission of the glazing in front of the blinds. All reflections come from the 3D courtyard. Curved and varied the foliage on the landing and lowered the window fill.
+
+R30　03 复审 7.5，偏合成。门玻改善，右窗下缘仍近乎整块暗色。检查模型发现，原先这里只在窗后预留约半米空间，近处还会反射布告柜。
+At 7.5, the lower portion of the right window remained the main doubt. Inspection showed that the original recess extended less than half a metre, with the board just outside.
+
+R31　东边另一室开到约 4.1 米深。补书桌、绿搪瓷台灯、案卷、柜子和挂画、两组室内光。调节百叶和侧窗，布告柜向东移动。西侧原有阅览室保持不变。
+Gave the room on the east a depth of about 4.1 m. Added an enamel desk lamp, files, cupboard, framed print and two light sources. Adjusted the blinds and casement. Moved the noticeboard east. The west study remains in place.
+
+R31　03 仍得 7.5。右侧房间有了实在的空间，但是照度偏高，灯和书的形状在受光的墙前显得简化。评审放大后倾向合成。
+The new room revealed a new weakness in 03. At 7.5 the reviewer leaned synthetic on seeing the simple lamp and books against a very bright interior.
+
+R32　降低东室两处光源的能量，增加书页、书签、灯的双臂、转轴、包边、引线和开关。增大窗扇开角，开启上悬窗，略改阳光、机位和横移弧线。117 毫米，f/1.92。
+Reduced both sources inside the east room. Built book pages and labels, articulated lamp arms, a pivot, rolled rim, lead and switch. Swung the casement wider, opened the fanlight and adjusted the sun and dolly at 117 mm, f/1.92.
+
+R32　03 复审 8。近景虚焦和外墙日照可信。判断略偏合成，理由是左右门框各有一批尺寸接近且倾斜方向雷同的深色短划。
+The foreground defocus and light convinced the reviewer. A pattern of similarly sized, slanted scratches on the jambs still tipped 03 toward synthetic at 8.
+
+R33　去掉两侧纵向分布的大批划痕，仅在门坎、合页和底部转角做几簇不规则的脱粒。雨痕由沿墙面高度延伸的低反差污渍控制。微调晨光和横移起止点。
+Removed the rows of directional scratches. Localised a few irregular patches of spalling near the hinge, threshold and lower corners, keeping low-contrast runoff on the wall. Refined the light and the limits of the dolly.
+
+R33　03 得 8 分。评审认为正常播放时像实拍，放大后注意到近似的窗台缺口和过于规整的楼梯、扶手和花盆，综合仍略偏合成。从本轮起提问明确允许“无法判断”，同时询问正反两方面证据。
+At 8, 03 was believable at playback speed. Similar sill defects, stair edges, railing and flowerpots tipped the enlarged view slightly toward synthetic. The question now explicitly allowed an undecided answer and asked for evidence both ways.
+
+R34　不同窗台分别保留完好边角、局部磨损或少量脱落。楼梯分块铺设石材，设置防滑细槽、踢面小缺陷、立杆接头、铜帽、木柱车纹和转弯收头。高窗台的陶盆口、托碟和枝叶分别塑形。降低后窗反射光。
+Left some sill edges intact and varied the location and size of spalling elsewhere. Divided the flight into separate stones with grooves and worn risers. Modelled rail fittings, caps, turned posts and handrail returns. Built separate ceramic lips, saucers and foliage for the landing. Reduced bounce light at the rear.
+
+R34　03 得 8，运动中有可信实拍感。放大后扶手太光滑，几片虚焦的树叶看似悬空，评审仍略偏合成。完成盲审后再向这位评审征询构图意见，建议让人眼高度的中焦镜头在五秒内缓移半步。
+At 8, the insert looked credible in motion. The rail and a few out-of-focus leaves still suggested a synthetic image. After recording the blind verdict we asked this reviewer about staging. They proposed an eye-level normal lens with a half-step move over five seconds.
+
+R35　按摄影建议再做 20 个行人高度的勘景，见 Eye。把拍摄距离从约 34 米缩到约 11 米。用 49 毫米镜头从小路一侧缓步经过院灯，取景从灯后移向搪瓷牌和院门。加强搪瓷釉面、门牌支承和紧固件，细化栏杆与扶手的不同磨损。
+Tested another 20 eye-level positions on the Eye sheet. Moved from a distance of about 34 m to 11 m. With a 49 mm lens the camera slips past the garden lamp and reveals the enamel sign and entrance. Refined the glaze, backing plate, screws and wear on the rail and balusters.
+
+R35　03 得 8，偏合成。评审认可掠过的虚焦前景、移动的窗玻璃反射、台阶水印和掉漆，但角度太斜，竖木条遮住了通道。
+At 8, 03 still leaned synthetic. The foreground, moving reflections, stone stains and flaked paint convinced the reviewer. Oblique sightlines replaced the interior passage with a wall of timber slats.
+
+R36　沿小路侧边回到入口中线方向，62 毫米。清理门洞内侧多余的竖线，结构上补墙脚转角和平台侧墙。把门扇打开到 92.8°，门挡随之移动，减小视线遮挡。加大窗框边缘圆角。
+Shifted the path back toward the entrance axis at 62 mm. Simplified the jamb lining, joined the plinth returns and landing cheek walls, opened the door to 92.8 degrees and reset the stop. Rounded the timber profiles further.
+
+R36　03 得 7.5。新角度露出过厅告示板，三张告示间距与版式重复。台阶和窗扇过于整齐，墙面树影与书架可信。
+At 7.5, the main new clue in 03 was a group of three nearly identical notices on the side wall. The steps and window edges seemed too perfect alongside the old door.
+
+R37　按纸张的厚薄改变卷角，分别制作五张尺寸、纸色、排印、倾角和固定方式不同的宣传页。补油灰脱落和压顶边缘的磨痕。改用靠近院内步道、低灌木之后的 66 毫米机位。
+Changed the size, tint, graphics, angle, curl and pins of five individual sheets. Added putty loss and chips on the sloped coping. Repositioned the 66 mm camera behind shrubs on the central path.
+
+R37　03 得 8。灌木视差、墙上的树影、门漆和窗玻璃令人信服，三只铰页的光泽雷同，栏杆和布告板仍显规整，评审略偏合成。此后使用独立编号和相对路径给评审看片，避免完整文件名透露制作工具。审片副本按 SHA-256 检查与存档一致。
+At 8, the hedge, reflected glass and flaking paint looked plausible, but the three matching hinge plates, railing and notices still suggested a model. From R37, review copies were given neutral codes and relative paths to reduce source cues. Each copy matched its archived sample by SHA-256.
+
+R38　每只合页按高度改变氧化点、铜锈和磨亮程度。为前景枫树补叶柄末端的细枝和弯曲叶片。实算前景深度约 12.3–13.3 米，拍摄以 114 毫米镜头将焦点从树枝移到约 34 米外的过厅。第 305–348 帧按对焦距离的倒数插值。
+Varied oxidation, pitting and polished areas by hinge height. Connected the foreground maple leaf clusters with twigs and curved blades. Projected the 3D foliage to measure a depth of about 12.3 to 13.3 m. On a 114 mm lens the focus pull from branch to portal about 34 m away uses reciprocal object distance from frame 305 to 348.
+
+R38　03 复审 7.5，偏合成。评审认可枝叶和楼体的视差、移焦、树影、门和台阶磨损。近景的主枝转折生硬，两根细枝近乎平行，叶片看似悬空。独立检查首帧也发现了这一问题。
+The rack focus and depth worked. At 7.5, the chief issue was the angular maple scaffold, two parallel twigs and apparently floating leaves. Separate inspection of the first frame revealed the same problem.
+
+R39　只针对靠近这条轨道的枫树，按原枝条走向生成弯曲中心线、枝领和局部膨大。所有低位细枝和末梢都按新的母枝曲线定位，接到叶柄。靠近摄影机的叶片有掌状裂片、翻卷和扭转。
+Rebuilt the near maple along curved branch centrelines with asymmetric sweeps, branch collars and local swell. Located low shoots, twigs and petioles on the new parent curves. Built the closer blades with palmate lobes, folds and twist.
+
+R39　03 得 8，偏合成。评审认可了焦点移动、空间视差、陈设和台阶质感。雨棚与窗台的直边和近景相似的叶片仍显齐整。
+The reviewer gave 03 an 8, citing the focus pull, spatial parallax, furniture and steps. The edges of the canopy and sills, and the similar leaf contours, still felt synthetic.
+
+R40　五段独立折边泛水，设螺钉、搭接、局部弯折、雨水冲刷和旧石痕。窗台的剖面变化延续到边角。近景枫叶的裂片长短、缺口、朝向、卷边和长宽比逐叶变化。
+Formed five individual metal aprons with folded edges, fasteners, seams, local distortion, rain marks and exposed aggregate. Varied the sill corners. Changed each near leaf's lobe depth, edge loss, orientation, curl and proportions.
+
+R40　03 独立复审得到 8 分，略偏实景拍摄。评审认可枫枝和楼体滑动速度不同、焦点移到红门与院牌，以及玻璃反射、旧漆和踏步磨损。放大后，栏杆、窗框和部分灌木仍显整齐。
+At 8, the independent viewer leaned toward live action for 03. They cited differential motion between the maple and building, the pull to the red door and plaque, reflections, flaking paint and tread wear. Railings, window frames and some shrubs still looked regular under magnification.
+
+02.1   逐镜试片结果   /   Shot review index
+下列各镜头都有一段被判断为偏实拍的试片。编号指向 Review.html 的对应版本，分数满分 10 分。68 段试片包含试错及对照。模型、镜头与灯光在后续工作中仍有细节调整。判断来自独立的 AI 评审观看各一秒的动态样本和放大画面，不代表人类观众测试或逐帧鉴定。
+Each shot had a sample judged closer to live action. The codes identify the samples in Review.html, scored out of ten. The 68 samples include unsuccessful trials. Some details of the models, framing and lighting continued to evolve. These are independent AI judgements of one-second samples and enlarged frames. They do not constitute a human audience test or frame-by-frame authentication.
+
+镜头 / Shot       版本 / Test      评分 / Score
+01  木铎           R06                8
+02  京师学堂       R07                8.5
+03  四合院         R40                8
+04  图书馆         R06                8.5
+05  牡丹园         R20                8
+06  生物园         R11                8
+07  东操场         R06                7.5
+08  双操场         R06                8
+09  金声路         R08                7.5
+10  主楼           R11                8
+11  京师广场       R06                8
+12  海淀           R10                8
+
+03   文案、作曲和录音   /   Script, score and voice
+
+文案　7.5 → 8.8
+初稿在 1902 年后直接跳到当代，师范教育的传递缺少具体动作。以《论语·八佾》的木铎起句，引到京师大学堂师范馆。故事中，老师陪孩子等一颗豆子发芽，跑步时也放慢脚步。后来学生成为老师，换他慢了半步。复审给历史感 8.0、中国文化辨识度 9.3、语言 8.8、情感 9.1。又把模糊的“有人”明确为“老师”。这个小故事是虚构的。
+The first draft jumped from 1902 to the present without showing how a teacher's practice survives. An Analects quotation and a specific act connect the two periods. A child remembers a teacher waiting for a seed and slowing down on the track. The grown student becomes a teacher and does the same. Review scores were 8.0 for history, 9.3 for Chinese cultural specificity, 8.8 for language and 9.1 for emotion. The indefinite “someone” became “teacher”. This vignette is fictional.
+
+配乐与混音　8.2 → 8.5
+以 D 羽五声材料写《半步》，古筝、二胡、笛与低弦呼应。初审肯定开头的金属余音、低弦和动机回归，指出约 21–23 秒及 54–56 秒的拨弦偏亮，跑步段鼓点过齐。收敛中高频和力度，错开鼓点，在约 40 秒给校园铃留出距离。复听终混给叙事 8.8、历史感 8.3、中国风味 8.5、空间 8.4。按复听意见再抬高两声铃。配乐单轨和带旁白的终混听感不同。
+Half a Step draws on a D yu pentatonic collection with guzheng, erhu, dizi and low strings. The first listener liked the opening resonance and returning theme but flagged bright attacks around 21–23 and 54–56 seconds and a metronomic running cue. Softened upper mids and attacks, loosened the drum pulse and made room for two bells near 40 seconds. The mix review gave 8.8 for narrative, 8.3 for historical weight, 8.5 for Chinese character and 8.4 for space. The bells were raised after this review.
+
+普通话旁白　7.2 → 7.8 → 8.3
+初稿字字着力，像报幕。把相邻两句合读再拆开，减小跑步段的停顿，突出“是你”，让校训两半留有间隔。第二轮“师范”的末字读音仍有歧义，结尾另试十二次，校名独立成句。第三轮给历史感 8.2、中国语感 8.8、自然度 7.8、电影感 8.4。自然度仍是声音中较弱的一项。成片用本地合成普通话。
+An overly emphatic first take sounded like an announcer. Related phrases were read together and recut. Shorter pauses during the run make the change of subject audible. The second reading left a tonal ambiguity in the university name. Twelve ending tests separated the name from the lead-in. Final ratings were 8.2 for historical weight, 8.8 for Chinese delivery, 7.8 for naturalness and 8.4 for cinematic tone. Naturalness remains a limitation of the synthesized voice.
+
+04   可复核的依据   /   Evidence
+
+review/roads.json　76 段道路和 6 处附加铺装连成一个路网。对 158 个普通楼翼的轮廓检查，行车及停车面、人行面的重叠各为 0.0 平方米。此测试不含单独建模的地标和城市背景。道路位置和宽度仍属估计值。
+The 76 corridors and six additional paved areas form one network. Road and parking triangles and the separate sidewalks each overlap the 158 ordinary wing footprints by 0.0 square metres. The test excludes individually built landmarks and the city backdrop. Widths and alignments remain estimates.
+
+review/fabric.json　以量化后的主旗数据计算，旗杆端漂移 0，两个方向边长相对变化绝对值的 99 分位分别为 2.06% 和 1.85%，最差约 5.08%。布料按位置约束近似受力，不含完整流体求解和自碰撞。枝干和叶柄由共同的阵风驱动，各自有惯性、转轴和响应频率。风向东偏北传递，位置不同会有时差。review/wind.csv 记录每帧旗端平均位置和一个示例树格的受力响应。
+The quantized main flag stays fixed at the hoist. Absolute segment strain at the 99th percentile is 2.06% and 1.85% along the two grid axes. The largest local value is about 5.08%. Driven position constraints approximate the cloth, without a full fluid simulation or self-contact solver. Tree trunks and petioles have their own inertia, pivots and frequencies in a shared gust field moving slightly north of east. The CSV records the mean free edge position and a representative tree-cell response at every frame.
+
+声音检查使用终混 WAV。综合响度约 −16.34 LUFS，真峰值约 −1.62 dBTP。脚步声的时间点见 review/steps.json。环境底声来自公开素材与拟音，未在校园现场录制。
+The mixed WAV measured about −16.34 LUFS integrated and −1.62 dBTP. See review/steps.json for footfalls. The soundscape combines external recordings and original foley.
+
+05   观众意见与第二次审查   /   Revisions after the first audience screening
+
+R41　第一版连剪后，观众指出木铎竖纹近似木纹，篆字边缘太直，学堂及图书馆题字像电脑字，校徽中心被带颜色的底盘填满。原有的一秒抽样没有识别这些问题。新增审片规则见 review/Acceptance.txt。补拍原画在 review/Profiles，数值是模型内部检查，不是对实物的测量。旧开场、花园、前半段三支有声试片保留供比较，配音与字幕均已撤换。
+The audience noticed wood-like streaks on the monument, rigid extrusions, type-like inscription shapes and a filled-in coloured library badge. The initial short tests missed them. See review/Acceptance.txt and review/Profiles. The dimensional checks apply to the model. Opening_02_cn, Garden_4K and FirstHalf_1080p are the previous sound and picture tests.
+
+木铎　将沿竖向拉伸约 8.6 倍的雨痕换成大面氧化、细粒和不规则洗痕。重绘篆书轮廓，铜板与文字共享顶点。测得横穿“大”下部的截面有四处起伏。回纹也由相交短棍改成折返连续的金属。静帧独立评分按新表前五项为 8、8、7、5、6。杆和铎乳连接已可见，球面太光，仍像新铜器，回纹端头像切断的圆管。亮线与网格剖面需要重查。
+Muduo. Replaced vertically stretched noise with patchy oxide and grain. Redrew the seal in relief on one continuous panel. The measured transect through the lower character has four crests. Replaced intersecting bars with continuous frets. Independent still scores in protocol order were 8, 8, 7, 5, 6. The bosses looked newly polished, the frets resembled cut tubing and a horizontal line needed investigation.
+
+京师学堂　根据多张正、斜视照片重绘“京師學堂”，四个闭合字背贴合匾面，模型最大凸起约 24.64 mm。约 4.864 × 1.28 m 的斜挂匾板向下俯 16°，正背面支承都有几何。独立评分 8.5、8、7、6.5、7.5。回纹拼角和托件可辨，侧边偏橙，底板云状斑太大。另需看清背部连接。
+Jingshi Academy. Hand-built the four characters as closed forms against a 4.864 × 1.28 m sign inclined 16 degrees, with a maximum projection of 24.64 mm. Scores of 8.5, 8, 7, 6.5 and 7.5 reflected improved shapes, but orange edges, large cloudy patches and a need to inspect the reverse mounts remained.
+
+图书馆　将字壳改为封闭卷边金属构件。北门题字背离墙约 36 mm，面离墙约 183 mm。撤去校徽中心及外圈实底，金属使用等 RGB 基色，以现场光线和环境反射产生明暗。独立审查复算每面 207 处支承。正对徽章圆域在真实工程内取 9,475 条射线，6,606 条直接击中石板，漏射 0。69.72% 是所测视角的模型透空比例。评分 8、8、8、7、8。侧面有真实折边，正面反光略浑，横向拉丝过粗。
+Library. Closed the metal returns of the three letters. Their backs sit about 36 mm above the wall, their fronts about 183 mm. Removed the backing from both centre and outer rim of the badge. Neutral metal reflects the scene. The reviewer counted 207 supports per entrance. Of 9,475 frontal rays through the badge, 6,606 hit the stone and none missed. The model is 69.72% open from this view. Scores were 8, 8, 8, 7, 8. Reflections read as murky and the horizontal brush marks were too coarse.
+
+三名技术评审只看了对应实景图、模型补拍和尺寸，连续性暂未评分。主楼也修复了平台遮挡第二级踏步、门把手未回接、地垫侵入旋转门等问题，挑檐四角斜接，窗台和遮阳板加折边。路缘石做斜切和圆角，黄漆随石面转折，不再另叠一个盒体。
+These three technical reviews covered reference photographs, supplementary views and geometry. They did not rate motion. Further repairs restored the second entrance tread, attached the door handles, cleared the revolving door mat, mitred the eaves and shaped the sill and sunshade returns. The kerb carries its paint on the turned edge itself.
+
+声音 V4　旧稿问题集中在一句之内不同词组的停连，跨镜时长无法诊断。撤掉按镜头切句和旧版合成声线，改写为两张地图的故事。第一次选声测试 11 条。C3 在“把”与“一幅”之间出现约 0.4 秒的低电平段，A3 又将“一幅”与“中国地图”分离，均不采用。把停顿、换气、专名内部的连读与音高重置分开听辨。
+Sound V4. The issue was breaks inside phrases. Rewrote the piece around two maps and auditioned eleven readings with a different synthesizer. C3 interrupted the preposition and object for about 0.4 seconds and A3 detached the measure word from the noun. Both were rejected. Breaths, pauses, name continuity and pitch resets were checked separately.
+
+R42　从侧面看题字 / Reading the returns
+京师学堂压低铜字，沿匾面法线测得约 22.27 毫米，减窄圆边、压暗侧壁，补齐石梁、托座。正面、剖面、连接、表面、专属细节分别为 9、8.5、7、8、8.5 分。背后支点太暗，要求有照明的缝内补拍。图书馆恢复字面平直法线，缩小拉丝尺度，减轻正面条痕，保留全镂空校徽。五项各 8 分。04 无提示短片被判断更像实景，真实感 8.5、运动 9。玻璃倒影偏软，室内灯管亮度偏匀。
+The academy letters now rise about 22.27 mm along the board normal, with a narrower bevel, darker returns, a dressed lintel and a lower seat. The five static scores were 9, 8.5, 7, 8 and 8.5. The rear supports needed a lit inspection. The library lettering received planar face normals and finer brushed highlights. The open badge was retained. All five still criteria scored 8. The unlabelled shot 04 sample leaned photographic at 8.5 for appearance and 9 for motion. Soft glass reflections and similar tube lights remained concerns.
+
+木铎统一网格间距，减弱暗接缝，降低连杆与乳钉的粗细比，减淡表面偏色。评审给 8、9、8、7、7，“大”字上方锤击纹仍显规律，回纹端头偏暗。11 无提示短片第一眼像实景，但复看偏向三维，真实感 8、运动 9。主要原因是台座侧面缺少层次、草地切边过齐、灌木重复。
+Regular grid spacing removed a dark seam, the rods became slimmer relative to the bosses and the copper cast more neutral. Scores were 8, 9, 8, 7 and 7. The dents above 大 looked regular and some fret ends read dark. An unlabelled shot 11 sample initially looked real but ultimately leaned CG at 8 for appearance and 9 for motion. The stair profile, lawn edges and repeated shrubs prompted another pass.
+
+声音 V5–6　测试分段后又录五条通篇，比较 G 至 K 的词间连读。G、I 的总分为 8.4、8.9。H、J、K 为 9.1、8.3、7.6。K 把“后来”单独悬在两次停顿之间，G 有重新起调，I 在“要找他们”之后吸气太重。H 的问句自然。“两张地图”稿的历史、中国特征、文学性、口语、声画预期分别为 8、9、9、8、6。评审担心当代京师学堂被当成开学旧址，且旧稿模糊了时间跨度和从教群体。
+Sound V5–6. After the split readings, five continuous performances were heard without the script. G and I scored 8.4 and 8.9 overall. H, J and K scored 9.1, 8.3 and 7.6. K isolated a single adverb, G restarted the sentence melody and I drew a loud breath mid-clause. H carried the question across the phrase. The two-map text scored 8 for historical depth, 9 for Chinese specificity, 9 for writing, 8 for spoken cadence and 6 for expected picture relation. The editor flagged the gap in dates and the risk of mistaking a present-day building for the first school.
+
+R43　支点、锤印和草坪 / Bearings, tool marks and lawns
+为京师学堂四个支点按连通构件分组测量。初次按高度选点时误选了下托脚，报出 100 毫米交叠，拆开支臂、下托后分别核对了贴匾、锚板、墙面和托脚顶面。测得的面差为 −0.01526 至 0 毫米，属于场景精度量级。Profiles43 的 13、14 号照片在缝内临时打灯，仅用于检查。支撑形式和尺寸仍为推断。评审复核 04–06、13–14、实景和数据，给 9、9、9、8、8。02 的独立动态评审给 7.5、9，倾向三维。匾额稳定，但上亮窗墨绿、灯形重复，要求再拍。
+For the four academy contacts an initial height filter included a lower shoe, reporting an apparent 100 mm overlap. Separate connected pieces were then tested at the plaque, anchor, wall and top of the shoe. Model plane differences ranged from −0.01526 to 0 mm, near scene precision. Profiles43 views 13 and 14 use a temporary light inside the gap. Hidden brackets are inferred. Review of views 04–06, 13–14, photographs and dimensions scored 9, 9, 9, 8 and 8. A separate motion assessment of 02 scored 7.5 and 9, leaning CG due to dark green glass and repeated light shapes. Another take was requested.
+
+木铎锤痕改用不同方向、长度与深度，回纹端头减弱。正面、侧面、连接、表面、细节得 8、9、8、7、7。锤痕改善，篆字边缘仍偏暗，回纹与实物局部放大比较少了一次内折。台座踏步增加挑边和凹缝，石材侧板降低光泽。西侧七块植床增添起伏、草色和随风的小叶，十二处花灌木打散。11 改为偏东侧的升降机位，盲评偏实景，8.5、9。草边仍太齐，近处路灯从雕塑下方穿过，继续移机比较。
+Planishing marks vary in orientation and depth. The raised seal and fretwork scored 8, 9, 8, 7 and 7 across the five still criteria. The outer shoulder stayed dark and a return was missing inside each spiral. Steps gained nosings and bedding joints. Seven beds received uneven turf and wind-driven blades. Twelve shrubs were repositioned or reshaped. An eastward move for 11 yielded a photographic vote at 8.5 and 9. A lamp crossed the lower arch and the turf edges still looked straight.
+
+声音 V7–8　一次读完，两张地图 / One reading, two maps
+按校史核对，补上五十年代与从教群体，京师学堂左上标明今日海淀校园。文本复评依次为 8.5、9、9、8.5、8.5。试读 L、M、N。L、M 的独立听评为 8.2 和 8.8，选择 M。整篇一次生成，在整句之间留出画面和脚步声。原声 22.87–23.48 秒“要找他们”后的换气偏长，在呼吸内部交叉淡化，缩短 342 毫秒，气声峰段压低 9.6 dB。人声初混听评 8.6，配乐 8.5。终混再舒展“一代代”和“慢慢铺开”，降低旗响约 2 分贝，六处古筝重复音重新设计触弦和按弦幅度。终混复听的自然度 8.8、历史气质 8.9、中国特点 8.7、旁白总体 8.9，音乐总体 8.8。校名紧凑，最后一记拨弦仍亮，未听出断词或遮字。总混 −16.8 LUFS，真峰值 −1.6 dBTP。所有听评都是 AI 评审意见。
+A revised script names the 1950s and identifies the teachers. An on-screen note locates the present-day campus. The text received 8.5, 9, 9, 8.5 and 8.5 in the same order as V6. Auditioned L, M and N. L and M scored 8.2 and 8.8. M is a single continuous take. At 22.87–23.48 in the source an inhale after 要找他们 was shortened by 342 ms and attenuated by up to 9.6 dB. Initial mix scores were 8.6 for the voice and 8.5 for music. The final dub gives two long phrases more time, reduces flag friction by about 2 dB and varies six zither attacks and bends. Final voice scores were 8.8 for naturalness, 8.9 for historical atmosphere, 8.7 for Chinese character and 8.9 overall. The score received 8.8. The school name is tightly phrased, the closing pluck still bright. Reviewers heard no clipped or masked words. The print measured −16.8 LUFS integrated and −1.6 dBTP. All listeners were AI reviewers.
+
+R44　回纹与折光 / Meanders and reflected light
+两排回纹在中央折回，补足内圈短折，氧化铜的反光范围更宽，降低“师大”字肩的深色环带。491 点截线的四个高点从 45.8–48.2 毫米降到 38.4–40.8 毫米。静态评审 8、9、8、8、8，准许整字特写，内折末端仍有重复暗楔。01 运动盲评给 7.5、9，认为像三维，指出同一处暗楔及字面偏软。11 西移机位，路灯让开拱口。盲评给 8、9，复看怀疑左上枝叶的连接与草坪边缘。
+The two frets turn into each other at the middle and gain short inner strokes. Broader specular response and lower shoulders soften the dark bands. Four peaks on a 491-point section fell from 45.8–48.2 to 38.4–40.8 mm. Still tests scored 8, 9, 8, 8 and 8. A separate motion test of 01 leaned CG at 7.5 and 9, citing a repeated dark wedge at the spiral tips and overly soft edges. A westward move separated the lamp from the arch in 11. A viewer scored it 8 and 9, suspecting synthetic leaves and lawn edges.
+
+R45　看见“师大” / Both characters in frame
+开场改用 35.9 毫米镜头，移动中纳入两个字、两层回纹与球形铎乳，内折收短并收圆。入口上亮窗从约 0.31 米增至 0.90 米，增加玻璃细微倾角、吊顶、圆形乳罩、门厅与后排分格。额外 16 个机位存于 Profiles45。01 和 02 的独立盲看仍偏三维，分别为真实感 7、8，运动均 9。近景枝叶仍像悬空，铎乳反射相似。入口灯影和进深已有改善，楼上蓝绿色玻璃过于相似。
+A 35.9 mm opening frames both characters, the two frets and the spherical bosses. Shorter rounded terminals soften the inner wedges. Transoms deepened from 0.31 to 0.90 m with slightly varied glazing angles, a ceiling, round diffusers and a second door line. Profiles45 contains 16 supplementary views. The separate unlabelled 01 and 02 motion tests still leaned CG at 7 and 8 for appearance, both 9 for motion. Leaves seemed detached and bosses reflected alike. The entrance read better, but the upper panes looked repetitive.
+
+R46　同一棵树 / The same tree
+把第 66 帧和广场机位还原到平面，确认两处悬叶都指向西侧约 (−50.26, 1.20) 米的同一株阔叶树。补上 3,420 条末梢，20,520 片叶各用 13 个顶点，叶柄锚定，随阵风发生不同相位的扭转。四小块近处草坪加入枯草、过缘叶片、石缝泥屑及树脚过渡。近景铜球略有成形偏差，氧化斑改变高光。收紧篆书的坡脚，日照提高到约 48°。京师学堂楼上 15 组高窗后增加约 3.9 米的真实进深、帘轨、格栅和室内遮挡。
+The western canopy at about (−50.26, 1.20) m enters both shots. Projecting frame 66 confirmed the tree identity. Added 3,420 terminal twigs and 20,520 individually shaped blades, each with 13 vertices, anchored petioles and phase-varying gust torsion. Dry tips, overhanging grass, stone joint debris and root cover break up the four nearest beds. Bosses vary subtly in forming and surface oxidation. The seal root is tighter and sunlight is about 48° above the horizon. Fifteen groups of upper windows at the academy have nearly 3.9 m of room depth with screens, curtain tracks and occlusion.
+
+独立盲评 01、02、11 真实感 7.5、8、8，运动均为 9，均偏三维。叶片摆动已连贯，远处塔楼窗格太暗且单一。门厅灯带仍平均，玻璃外反射不明显。雪松的层次和石铺地磨损仍欠变化。Range46 保存三个机位的首尾帧，用来检查构图与穿帮。
+Independent unlabelled scores for 01, 02 and 11 were 7.5, 8 and 8, with 9 for motion throughout. All three leaned synthetic. Motion read naturally but the distant tower windows, vestibule light, faint reflections, cedar tiers and clean paving remained concerns. Range46 preserves both ends of the three moves for clearance checks.
+
+R47　窗的深处 / Beyond the glass
+重新刻画西南高楼的窗洞、分层板与金属窗框，加入约 20 厘米的退距、室内帘饰和部分空调外机。学堂门廊改间接照明，调整玻璃透反比例，补种对面树木，让窗里能看到随摄影机变化的树影。广场西侧雪松打散枝层，石缝与花坛外缘增加水痕和磨损，摄影机升起时避开拱口。
+The southwest tower gains roughly 20 cm window reveals, slab edges, metal frames, blinds and a few condensers. Concealed vestibule lighting and newly planted trees opposite the academy give a moving reflection. The cedar crowns, stone joints and weathering at the plaza were reworked. The rising camera clears the arch.
+
+独立盲看 02 为 8.5、9，11 为 9、9.5，两镜均偏实拍。局限是学堂压条的明度与笔画接近，雪松背光面偏暗。01 为 7.5、9，仍偏三维，怀疑树叶连接和字缘过于规整。为此另测 12 个机位，见 review/Iterations/Angles47.jpg。
+Unlabelled viewers leaned live for 02 at 8.5 and 9, and 11 at 9 and 9.5. Trim and strokes are close in value and the cedar is dark in shade. Shot 01 still leaned CG at 7.5 and 9, with thin leaf attachments and overly even relief. A separate sheet records 12 candidate views in review/Iterations/Angles47.jpg.
+
+R48　逆着光看 / Raking light
+第 01 镜从斜侧移向正面，用 37.6 毫米、f/2.13 拍摄。加粗并收尖近树末梢，截面由三边增至四边。用变化的局部深度修整字肩。Range48 的低角度复看发现“大”字在片尾过近右边界，字冠在特定角度出现周期斜纹。保留失败试验，下一轮改写表面与运镜。学堂门廊两端均保留匾额，广场镜头移过树冠后主楼露出。
+A low 37.6 mm f/2.13 move turns from an oblique view toward the face. Terminal twigs became thicker at their base and tapered with four sides instead of three. The letter shoulders vary in depth. Range48 revealed that 大 approached the right edge of the closing frame, with diagonal periodic marks on the crown in grazing light. That test is retained for comparison. The plaque clears both ends of the second move. The main hall emerges beyond the canopy in the square.
+
+R49　铜的截面 / Through the copper
+取消可能连成条纹的叠加正弦项，改用两级随机场控制字肩。微调摄影机终点，片名改暖白色。Range49 保存五个时点。未标注来源的 01 片段真实感 8，运动 9，仍偏三维，主要疑点为球面光泽相近和“大”字上方的窄折光。评审肯定了投影、虚焦与遮挡。
+Two scales of scattered offsets replace the sine bands on the die. The camera ends slightly further across and the title is warm ivory. Range49 contains five moments. A fresh reviewer gave 01 an 8 for realism and 9 for motion, leaning synthetic because of similar specular lobes on the bosses and a narrow crease on 大. Cast shadows, focus and moving occlusions held up.
+
+按第二次审查办法，另一位 AI 评审检查了 16 张细部图、5 个拍摄时点、代码和截面。木铎 9、9、8、8、8、8，最后一项仅抽查时点。学堂 9、9、9、8、8，图书馆 8、9、8、8、9，此次静态检查不评价两馆连续性。四个截面高点相对理想弧面分别为 38.75、39.98、40.95、39.50 毫米，含板面起伏。学堂托件的最大接触误差为 0.01526 毫米。图书馆校徽外圈内取样 9,475 条射线，6,606 条到达石墙。实物内部固定方式未知。
+A separate AI inspection used 16 close-ups, five moments, source code and sections. Under the second protocol the monument scored 9, 9, 8, 8, 8, 8, with motion sampled only at five points. Academy 9, 9, 9, 8, 8 and library 8, 9, 8, 8, 9 exclude continuous motion. Section peaks measured 38.75, 39.98, 40.95 and 39.50 mm from the reference ellipse including sheet undulations. Academy bracket contact error was at most 0.01526 mm. Of 9,475 model rays within the library emblem, 6,606 reached the stone wall. The actual concealed fixings are unknown.
+
+R50　铎乳的反光 / The light on the bosses
+按网格连通性识别 36 枚铎乳，各自计算氧化膜与抛光差异。收紧内孔，放宽部分外侧转角，让字肩宽窄随位置变化。开场日光转向约 −41°。模型截线四峰为 38.61、39.57、41.15、39.07 毫米。新评审仍偏三维，7.5、9，认为凹沟、连接缝和大平面的旧化差异太小。图书馆已用 R49 场景输出，两个版本的 120 帧均解码通过。
+All 36 connected boss islands now have individual oxide and gloss histories. Counter edges tightened and outer shoulders vary across the sheet. The opening sun moved to roughly −41°. The section peaks read 38.61, 39.57, 41.15 and 39.07 mm. A new reviewer leaned CG at 7.5 and 9. Grooves, seams and flat sheet still showed too similar a pattern of weathering. Both 120-frame library prints used the R49 scene and passed full decoding.
+
+R51　接缝与空气 / Weather at the joints
+开场后撤，用 49.5 毫米、f/2.18，方位角 −30.4°。场内的阔叶树与远处屋檐同时进入画面。标题上移以避开树梢。每枚铎乳上下增加与贯杆相接的圆角，按实际表面坡度和弯曲方向计算字根凹部、压边处的积垢与笔画下方的浅水痕，凸起端的抛光宽度也随弧面变化。独立 AI 评审在未标注来源的一秒片段中偏实拍，真实感与运动均为 9，依据是叶片的翻面和不同深度的遮挡。球面高光相似、字肩圆滑仍是疑点。16 个补拍机位和模型数值在 review/Profiles51。Range51 展示五个时间点。
+With the camera further back, the 49.5 mm f/2.18 view includes the moving canopy and distant roof. The sun azimuth is −30.4°. The title clears the branches. Small fillets meet the rods at the poles of each boss. Surface slope and curvature guide oxide in the drawn recesses, weather at the edge strips, drainage below the strokes and rubbed high points. A fresh AI review of an anonymous one-second take leaned live at 9 for appearance and 9 for motion. Leaf turns and the parallax of the rods against the roof helped. Similar highlights and rounded shoulders remain possible tells. See review/Profiles51 for sixteen supplementary views and measurements, Range51 for five points in the opening move.
+
+R52　放映检查 / Screening the final cut
+《风过木铎》成片 60 秒，24 fps，共 1,440 帧。两个 3840 × 2160 版本各有普通话与音乐音效两轨，1920 × 1080 预览含普通话混音。三份文件均完整解码，11 个镜头切点与时间表吻合。中英文 SRT 分段时间一致，两份 4K 音轨分别解码后逐样本相同，预览普通话与母版相同。原始 WAV 与成片解码音频的各声道相关系数均大于 0.9999。复核了片头与片尾淡化、学堂时地标注、字幕区及无字画面。
+All three editions decode to 1,440 frames at 24 fps, with the expected eleven cuts. The 3840 × 2160 files carry Mandarin and music/effects. The 1920 × 1080 preview carries the Mandarin mix. Corresponding audio tracks decode identically, each channel correlating above 0.9999 with its source WAV. The Chinese and English SRT timings match. The checks cover both fades, the present-day caption at the academy, speech captions and clean pictures.
+
+第 01、02、09–12 镜由 R51 工程输出，第 04 镜由 R49 输出。03、05、06 使用先前完成的 4K 无字镜头叠印新版字幕，保持原分辨率与色彩处理，多一次有损编码。07 沿用无字画面，08 从原始帧印入新版字幕。其余场景的后续细节修改没有追溯重拍所有远处背景。重建同一项目可能出现细微差别。
+Shots 01, 02 and 09–12 were printed from R51, and 04 from R49. Shots 03, 05 and 06 received the new wording over existing clean UHD takes at native size and grade, adding one lossy encoding generation. Shot 07 uses its clean image. Shot 08 received new captions from the original frames. Not every distant detail was reprinted after later changes to the wider world. A fresh render can differ slightly.
+
+风的复查。独立 AI 评审解码了第 09 镜无字版全部 120 帧。在缩小到五分之一的画面中，第 1.75、2、2.25 秒，楼角横坐标依次为 268、265、263 像素。下垂枝梢的横坐标为 303、293、301，纵坐标为 358、369、361。固定参照持续左移，枝条先向左下偏再回弹。可据此判定有独立运动，不能用画面反算实际风速。
+Wind check. An independent AI reviewer decoded all 120 frames of the clean ninth shot. At one fifth size, the x coordinate of a building corner at 1.75, 2.00 and 2.25 seconds moved from 268 to 265 to 263 pixels. One twig moved from (303,358) to (293,369) to (301,361). It recoils while fixed features continue to drift left. This establishes local movement but does not measure the air speed.
+
+12 个镜头各至少一份未标注来源的短试片最终得到偏实拍评价。试片与成片按时间线对应，评审并未把 60 秒全部判为实拍。共收录 93 段试片，见 Review.html。Index.html 含 1,440 个相机样本、五段听辨、道路补拍与金工检查。在 1430 和 390 像素宽度下检查了双语切换、画面对照、跳转、试听与文件链接。
+At least one unlabelled short test for each of the twelve shots eventually leaned live in the AI reviews. These were selected tests, not a finding about every second of the finished film. Review.html indexes 93 tests. Index.html includes 1,440 camera samples, five listening comparisons, additional road views and metalwork inspections. The bilingual controls, comparisons, seeking, audio and links were tested at widths of 1430 and 390 pixels.

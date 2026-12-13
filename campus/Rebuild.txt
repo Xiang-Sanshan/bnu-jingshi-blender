@@ -1,0 +1,149 @@
+风过木铎   /   A LESSON REMEMBERED
+制作与复现   /   PRODUCTION AND REBUILD
+
+01   环境   /   Environment
+
+只编辑或重拍时，直接在 Blender 里打开 BNU_Campus.blend 即可。模型、位移关键帧、图像和声音已经写入工程。下文用于从源文件重建。请在复制出来的目录运行命令，以免覆盖原有作品。每次从项目根目录开始，保持 assets、src、review 等相对位置不变。
+
+For ordinary editing, open BNU_Campus.blend directly. The geometry, animation, images and audio are in the file. To rebuild from source, run these commands from the root of a separate copy of the project. Outputs are written in place. Keep the folder layout intact.
+
+制作机   /   Production workstation
+Windows x64 · Blender 5.3.1 · Cycles / OptiX · NVIDIA GeForce RTX 4070 Laptop GPU 8 GB · 16 GB host RAM
+CPython 3.13.2 · NumPy 2.4.6 · SciPy 1.18.1 · Pillow 12.2.0
+Shapely 2.2.0 · imageio-ffmpeg 0.8.2 · FFmpeg 9.0.2 essentials build
+Qwen3-TTS 1.7B VoiceDesign (Q8_0, CPU) · sherpa-onnx 2.0.4 for checks · g++ for the optional flag solver
+
+Blender 自带 Python 运行建模、摄影和渲染脚本。系统 Python 运行音频、道路计算、字幕、编码和检查脚本。FFmpeg 构建需要 libx264、libass、zscale、AAC。脚本优先在 PATH 上查找 ffmpeg，在 Windows 上也会检查 work/pydeps/imageio_ffmpeg/binaries。原片的几何题字使用楷体、黑体、华文行楷、Arial Bold、Times New Roman Bold 等系统字体，片名与字幕使用华文楷体、Garamond、华文宋体、微软雅黑。字体文件不附送。需要重建且缺字时，调整 src/base.py、muduo.py、library.py 及相关 label 参数中的字体路径和 src/titles.py 中的字体族。打开已经打包的模型时，三维文字已经转为几何。
+
+Blender runs modelling and camera scripts with its own Python. Ordinary Python runs the audio, road construction, subtitle, encoding and validation scripts. FFmpeg needs libx264, libass, zscale and AAC. The programs prefer ffmpeg on PATH and also search the Windows imageio-ffmpeg folder under work/pydeps. Rebuilding the geometry uses local fonts including KaiTi, SimHei, STXingkai, Arial Bold and Times New Roman Bold. Screen typography uses STKaiti, Garamond, STSong and Microsoft YaHei. Fonts are not distributed. For another platform, change font locations and names in base.py, muduo.py, library.py, label calls and titles.py. In the saved project, signs have already been converted to geometry.
+
+02   命令   /   Commands
+
+以下是 PowerShell 命令。把 blender.exe 路径换成本机路径，或在 PATH 中提供 blender。Python 依赖建议装在独立环境中。模型本身不需要额外插件。
+The commands below use PowerShell. Set $bl to the installed Blender executable. Use a separate Python environment. No Blender add-ons are required.
+
+    $bl = 'blender'
+    $env:PYTHONUTF8 = '1'
+    New-Item -ItemType Directory -Force -Path work,review,audio,captions | Out-Null
+    python -m pip install numpy==2.4.6 Pillow==12.2.0
+    python -m pip install --target work/pydeps --no-deps scipy==1.18.1 shapely==2.2.0 imageio-ffmpeg==0.8.2
+
+已提供道路三角网和布料缓存。改动道路或风场后才需要重新生成。道路脚本同时检查三角网连通性和普通楼翼轮廓。布料求解器使用 g++ 编译，或把编译好的求解器路径作为 flag_bake.py 的参数。
+The triangulated roads and baked fabric are included. Regenerate these only after editing the road or wind inputs. The paving script also tests network connectivity and the ordinary wing footprints. The cloth script compiles with g++ or accepts a previously compiled solver as its first argument.
+
+    python -B src/paving.py
+    python -B src/flag_bake.py
+    python -B src/motion_check.py
+
+从源文件重建场景和摄影机。生成的工作工程保存在 work/Cut.blend。更改了几何或摄影时，请用新的工作目录，避免复用不同版本的同帧缓存。
+Build the scene and cameras from source. The working scene is work/Cut.blend. Use a fresh working directory when changing the model or camera paths to avoid mixing old frames with a new cut.
+
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 --python src/build.py
+
+配乐从 66 个单音重新合成。samples.py 在已有采样通过哈希检查时不下载文件。旁白使用 assets/voice/read.wav 中一次通读的普通话合成声。soundstage.py 依赖 shots.json 和 spotting.json。所有分轨均为 48 kHz 双声道 WAV。
+Rebuild the music from 66 individual samples. samples.py checks the hashes and downloads only missing or damaged notes. The spoken performance uses a single continuous synthetic take in assets/voice/read.wav. Run soundstage.py after the scene and dialogue to supply shots.json and spotting.json. All stems are stereo 48 kHz WAV files.
+
+    python -B src/samples.py
+    python -B src/score.py
+    python -B src/documentary.py
+    python -B src/soundstage.py
+    python -B src/titles.py
+
+换声选项   /   Optional voice session
+
+重新混音不需要语音模型。合成环境仅供另录时参考。src/reading.json 记录本版英文声音描述、整段中文原稿、随机种子和采样参数，没有参考人声。工作目录里另录一整条，听完后再自行决定是否替换 assets/voice/read.wav。新录音的字音、气息和时长可能不同，须重新听辨并在 documentary.py 修改切点、时间伸缩、音量包络和字幕时点。原声音长 25.44 秒，剪辑以该文件的采样时钟为准。重新写稿后还要更换 titles.py 中的译文。
+No speech model is required for the mix. To audition a new take, use the full Mandarin script, voice description and sampling parameters in src/reading.json. No reference voice was used. Audition work/booth/read.wav before changing assets/voice/read.wav. The edit is timed against the supplied 25.44-second recording. Re-spot any new performance in documentary.py, including the breath crossfade, tempo changes, envelopes and captions. Update the translation in titles.py if the words change.
+
+    https://github.com/ServeurpersoCom/qwentts.cpp/tree/2edb35f87b709a070b2d5379f77e5c52a1daa585
+    https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF/tree/b7ee2e8c7459c3bea99da23e3d178125a7d1713c
+    qwen-talker-1.7b-voicedesign-Q8_0.gguf   → work/design.gguf
+    qwen-tokenizer-12hz-Q8_0.gguf            → work/codec.gguf
+
+    cmake -S work/qwentts -B work/qcpu -G Ninja -DCMAKE_BUILD_TYPE=Release -DGGML_CUDA=OFF -DGGML_BLAS=OFF -DGGML_NATIVE=ON -DGGML_CCACHE=OFF -DBUILD_SHARED_LIBS=OFF
+    cmake --build work/qcpu --target qwen-tts --parallel 2
+    $env:QWEN_TTS_EXE = (Resolve-Path work/qcpu/qwen-tts.exe).Path
+    python -B src/reading.py
+
+上例假设在 work/qwentts 放置带依赖的相应源代码，使用兼容的 C++ 编译环境。制作机使用 MinGW，最终链接时显式指定本地 GCC 和运行库搜索路径。可用已有的兼容 qwen-tts.exe 跳过编译。src/listen.py 是可选的断词定位工具，使用 sherpa-onnx-zipformer-ctc-zh-int8-2025-07-03 中的 model.int8.onnx 与 tokens.txt，放在 work/asr。识别时点只作听辨辅助。
+The build example assumes a source checkout with dependencies in work/qwentts and a compatible C++ environment. Local linking required explicit MinGW GCC and runtime search paths. A compatible prebuilt executable also works. Optional word-boundary checks in src/listen.py use model.int8.onnx and tokens.txt in work/asr from sherpa-onnx-zipformer-ctc-zh-int8-2025-07-03. Recognition provides approximate cues for listening.
+
+早期样片使用 src/narration.py、src/dialogue.py、src/script.py 和 assets/voice/line*.wav。仅为存档留用。重建本版请按上文调用 src/documentary.py。
+The old narration.py, dialogue.py, script.py and line*.wav document earlier previews. Use documentary.py for this edition.
+
+把声音和制作资料打包，独立重开检查。audit.py 会切到十二个镜头的首、中、末帧，并从求值后的网格读取旗面和叶片的位置。
+Pack the project, then reopen it independently. The audit checks the beginning, middle and end of each camera move, and measures flag and leaf motion on evaluated meshes.
+
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 work/Cut.blend --python src/pack_audio.py
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 BNU_Campus.blend --python src/audit.py
+
+03   摄影与后期   /   Photography and finishing
+
+各镜起止帧见下表，帧号从 1 开始。焦距以毫米计。对焦距离与姿态逐帧保存在 review/cameras.csv。日照角度、天空、曝光、空气透视强度与镜头切换同步。每个镜头内部的日光保持稳定，位移和阴影来自场景运动。光照通过 HDR 环境、太阳与局部补光共同形成。合成器用距离通道模拟空气散射。柔化、色彩曲线、轻微暗角、颗粒、字幕和淡入淡出在编码时完成。无字版保留调色和最后一镜完整曝光。
+
+Frames are one-based and inclusive. Lens lengths are in millimetres. See review/cameras.csv for focus and pose at each frame. Sun direction, sky, exposure and atmospheric perspective change at editorial cuts. Light is stable within each shot. HDR environments, direct sunlight and local bounce lights illuminate the scene. The compositor uses scene distance for atmospheric perspective. Finishing adds optical softening, colour curves, light falloff, grain, type and fades. The clean version retains the grade and full exposure of the last shot.
+
+    ID    Frames      Lens       f/        SPP      Shot
+    01    0001–0132    49.5      2.18      16       木铎  Muduo
+    02    0133–0276    44        2.63      14       京师学堂  Jingshi Academy
+    03    0277–0396   114        1.87      14       四合院  Quadrangle
+    04    0397–0516    48        2.65      18       图书馆  Library
+    05    0517–0636    86        2.17      16       牡丹园  Peony Garden
+    06    0637–0732    87       10.30      20       生物园  Biology Garden
+    07    0733–0840    47        5.60      16       东操场  East track
+    08    0841–0948    34        5.60      12       双场  Twin tracks
+    09    0949–1068    85        4.27      18       国旗  Flag
+    10    1069–1188    29.24     4.63      14       主楼  Main Building
+    11    1189–1332    24.65     3.36      16       京师广场  Jingshi Square
+    12    1333–1440    36        7.10      14       校园全景  Haidian
+
+工程里保留 64 采样上限、自适应阈值 0.026，方便进一步拍摄静帧。视频脚本固定上述采样数，4 次最大反弹，2 次漫反射，3 次光泽反射，4 次透射，OIDN 降噪，AgX Medium High Contrast，0.43 帧快门。分批生成原生 3840 × 2160、RGB 16 位 PNG。全部中间帧需要数十 GB 空间。重建时两种版本逐镜从同批原画编码，合片时直接复制视频流，再从原始 WAV 加入两条 AAC 声轨。切换显卡、驱动、采样或字体后，画面不保证逐字节相同。
+
+本机在第 1 至 4 镜和第 7 至 12 镜使用可选的散热间隔。在 PowerShell 设置 $env:BNU_RENDER_REST='1' 可开启。每帧写入后至少间隔 1.5 秒，每 48 帧休息 12 秒。普通间隔在温度读数高于 73°C 时会适当延长。此设置只影响机器上的耗时，动画时间和采样数保持一致。
+To reproduce the optional cooling breaks used locally on shots 1–4 and 7–12, set $env:BNU_RENDER_REST='1' in PowerShell. Rest at least 1.5 seconds after each file and 12 seconds every 48 frames, allowing for a short extra pause when the GPU still reports over 73°C. Only elapsed render time changes.
+
+The saved scene retains adaptive sampling with a limit of 64 and a threshold of 0.026 for stills. For the film, render.py sets the per-shot samples above, a maximum of four bounces, two diffuse, three glossy and four transmission, OIDN, AgX Medium High Contrast and a 0.43-frame shutter. Native 3840 × 2160 16-bit RGB PNGs can take tens of GB. For fresh renders both editions are encoded per shot from those frames. Assembly stream-copies the video and adds two AAC tracks from the original WAVs. Hardware, driver, sampling and font differences can affect reproduction.
+
+    foreach ($batch in @('1,276,1,2','277,516,3,4','517,732,5,6','733,948,7,8','949,1188,9,10','1189,1440,11,12')) {
+        $lo,$hi,$a,$b = $batch.Split(',')
+        & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 work/Cut.blend --python src/render.py -- $lo $hi
+        if ($LASTEXITCODE) { throw 'Cycles' }
+        python -B src/cutroom.py print $a $b
+        if ($LASTEXITCODE) { throw 'Print' }
+        python -B src/cutroom.py check $a $b
+        if ($LASTEXITCODE) { throw 'Check' }
+    }
+    python -B src/excerpt.py --half
+    python -B src/cutroom.py join 12
+    python -B src/encode.py --type preview
+    python -B src/verify_video.py
+    python -B src/verify_video.py clean
+    python -B src/verify_video.py preview
+    python -B src/verify_editions.py
+
+本次剪辑中，第 03、05、06 镜的 16 位原帧在换稿前已按计划释放。新字幕以这三镜已经校验的 3840×2160 无字中间片为源，按原尺寸高码率重压一次，未再调色。详见 src/retitle.py 和 review/Rolls。重建时可按上文从原始帧直接生成。
+For this edit the original 16-bit frames of shots 03, 05 and 06 had been retired before the script change. Their revised subtitles used the verified clean 3840×2160 reels with one extra high-quality encode and no resizing or second grade. See src/retitle.py and review/Rolls. A fresh build can print directly from the original frames.
+
+每段通过解码与校验后，可只保留 work/rolls 里的成对视频段和 review/Rolls 里的校验记录，以节约磁盘。重新渲染旧镜头时使用新的 work/frames 目录，重新编码时加入 --force。完整性报告在 review 中。附加的独立机位及地图按以下顺序输出。
+After the two reels for a shot pass decode and checksum verification, retaining the pair in work/rolls and the manifests in review/Rolls allows raw frames to be retired. Use fresh frames and pass --force to the print command for replacements. Integrity reports are in review. Additional review cameras and maps can be regenerated with these commands.
+
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 work/Cut.blend --python src/framing.py -- Street 1 2 3 4 5 6 7 8 9 10 11 12
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 work/Cut.blend --python src/photographs.py
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 work/Cut.blend --python src/sections.py -- Profiles51
+    python -B src/evidence.py
+    python -B src/camera_map.py
+
+小样示例。参数为试片名、尺寸百分比、连续帧数、采样数、镜号。历史试片可在 review/Iterations 下查看。重新运行以下命令使用当前场景。
+Example test roll. Arguments specify name, resolution percentage, frame count, samples and shot numbers. Historical tests are in review/Iterations. The commands below render the current scene.
+
+    & $bl -b --factory-startup --disable-autoexec --python-exit-code 1 work/Cut.blend --python src/dailies.py -- Test 40 24 15 3 5
+    python -B src/printfilm.py Test 3 5
+
+复核与分发   /   Validation and distribution
+
+verify_editions.py 独立检查每个版本的音轨顺序、默认音轨、语言和声道数。逐声道比较解码后的声音与工程 WAV，逐镜抽取同一帧检查两版字幕或标题差异和预览同步，核对首末帧的淡入淡出。结果在 review/editions.json。
+The additional edition check inspects the audio roles, language, channel counts and default track. It compares each decoded channel against its WAV, samples the same frame in every shot for titles, captions and preview alignment and tests both fade endpoints. See review/editions.json.
+
+在保留交付目录中的历史试片和检查记录、完成上述验证之后，可在工程根目录执行以下命令。输出为 BNU_Campus_Package.zip、BNU_Campus_Package.sha256 和 SHA256SUMS.txt。打包程序会重新打开压缩包并核对每个文件。
+Keep the historical tests and reports in review. After validation, run this command in the project root to rebuild BNU_Campus_Package.zip, BNU_Campus_Package.sha256 and SHA256SUMS.txt. It reopens the archive and checks the contents of every file.
+
+    python -B src/package.py

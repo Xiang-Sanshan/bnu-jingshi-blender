@@ -1,0 +1,23 @@
+{
+  "units": "m",
+  "corridors": 76,
+  "aprons": 6,
+  "connected_components_excluding_sidewalks": 1,
+  "tested_wings": 158,
+  "triangles": {
+    "city": 78,
+    "new": 115,
+    "red": 12,
+    "granite": 6,
+    "brick": 91,
+    "foot": 272,
+    "parking": 37,
+    "tar": 2382,
+    "side": 4694
+  },
+  "overlap_wings_road_incl_parking_m2": 0.0,
+  "overlap_wings_sidewalk_m2": 0.0,
+  "area_road_inc_parking_m2": 217742.591,
+  "area_sidewalk_m2": 80180.286,
+  "test_scope": "Ordinary building footprints against generated pavement triangles. Excludes landmarks, landscape, entrances and the urban backdrop."
+}

@@ -1,4 +1,7 @@
-《木铎金声 · 京师广场》项目  /  Muduo · Jingshi Square project
+《风过木铎》与《木铎金声 · 京师广场》项目
+A Lesson Remembered and Muduo · Jingshi Square projects
 https://github.com/Xiang-Sanshan/bnu-jingshi-blender
-https://creativecommons.org/licenses/by/4.0/
-请标明修改，参见 NOTICE.txt。 / Indicate changes. See NOTICE.txt.
+v2.0.0 · https://github.com/Xiang-Sanshan/bnu-jingshi-blender/releases/tag/v2.0.0
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+保留以上署名、来源与许可链接，说明所作修改。适用范围以 LICENSE.txt 和 Credits.txt 为准。
+Retain this credit, source and licence link. Describe your changes. See LICENSE.txt and Credits.txt for scope.

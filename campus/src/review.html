@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>风过木铎 · A Lesson Remembered</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f3f1e9;--bronze:#764627;--hair:#c6c8bb;--ink:#172c29;--mono:'Cascadia Code',Consolas,monospace;--song:'STSong', 'Songti SC', 'SimSun', Georgia,serif}
+body{margin:0 auto;padding:31px 4.5vw 45px;max-width:2048px;color:var(--ink);background:var(--paper);font:15px/1.65 system-ui,'Microsoft YaHei',sans-serif}
+body.en{font-family:Segoe UI,system-ui,sans-serif}
+button,a{text-decoration:none;color:inherit;font:inherit;outline-offset:5px;cursor:pointer}
+button{background:transparent;border:none;padding:0}
+button:hover,a:hover{color:var(--bronze);text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:2px solid #b0682b}
+main{display:grid;grid-template-columns:minmax(0,1.778fr) minmax(0,1fr);gap:clamp(15px,2.1vw,42px)}
+header,.line,nav,.chapter,.mix,.assets,.controls{display:flex;align-items:center;justify-content:space-between}
+header{padding-bottom:21px;border-bottom:1px solid var(--ink);gap:26px}
+h1{font:500 clamp(31px,3vw,51px)/1.25 'STKaiti','KaiTi',var(--song);margin:0;letter-spacing:.155em;white-space:nowrap}
+h1 span{display:inline-block;margin:0 .7em .18em .55em;font:normal 12px/1.1 Georgia,serif;letter-spacing:.19em;color:var(--bronze);vertical-align:middle}
+nav,.controls,.assets{gap:22px;flex-wrap:wrap}
+header nav{font-size:14px;justify-content:flex-end;gap:22px}
+#locale{font:italic 16px Georgia,serif;border-left:1px solid var(--hair);padding-left:20px}
+.kicker,.minor{font:12px var(--mono);letter-spacing:.08em;color:#55665c;line-height:1.5}
+.line{height:59px;gap:10px}
+.line .kicker{font-size:13px}
+#tc{font:16px var(--mono);letter-spacing:.09em;color:var(--bronze)}
+video{width:100%;aspect-ratio:16/9;display:block;background:#121d1d}
+.map{background:#d3d7c2;position:relative;overflow:hidden;aspect-ratio:1;border:1px solid #cfcec0}
+#plan,#needle{width:100%;height:100%;inset:0;position:absolute;display:block}
+.map a{font:12px var(--mono);position:absolute;right:10px;top:10px;display:block;color:#f3f1e9;background:#162927d9;padding:6px 9px}
+#needle{pointer-events:none}
+.controls{gap:14px;font-size:13px}
+.controls button{padding:3px 0 2px}
+.controls [aria-pressed=true]{border-bottom:1px solid var(--bronze);color:var(--bronze);font-weight:600}
+.chapter{gap:14px;align-items:start;padding-top:22px}
+h2{font:500 clamp(23px,2.2vw,39px)/1.25 var(--song);letter-spacing:.05em;margin:0}
+#sequence{color:var(--bronze);font:15px var(--mono);margin-top:7px;letter-spacing:.05em}
+#label{margin-right:auto}
+#readout{font-size:12px;color:#43594f;margin-top:7px;font-family:var(--mono)}
+#spoken{min-height:2em;margin:10px 0 0;font-size:17px;font-family:var(--song);color:#43594f}
+#transport{flex-shrink:0;display:flex;gap:9px}
+#transport button{font:21px/1 Georgia,serif;border:1px solid var(--hair);height:35px;width:42px}
+#transport button:hover{background:#e3e4d9;text-decoration:none}
+#xyz{font-family:var(--mono);font-size:14px;padding-top:19px;letter-spacing:.018em}
+.legend{display:flex;align-items:center;gap:17px;font-size:13px;color:#41554d;flex-wrap:wrap;margin-top:8px}
+.legend span:before{display:inline-block;content:'';width:9px;height:9px;background:#923d27;border-radius:50%;margin:0 6px 0 0}
+.legend span:nth-child(2):before{background:#bc9046}
+.legend span:nth-child(3):before{height:7px;width:7px;border:1px solid #254137;background:#efe7cf}
+.band{border-top:1px solid var(--hair);margin-top:27px}
+.band h3{font-size:15px;font-weight:600;letter-spacing:.12em;margin:0}
+ol{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:0;margin:0;gap:21px 15px}
+li button{display:block;width:100%;text-align:left}
+.still{width:100%;aspect-ratio:16/9;overflow:hidden;background:#d6d5c9;position:relative}
+.still img{width:100%;height:100%;object-fit:cover;transition:transform .28s ease}
+li button:hover img{transform:scale(1.027)}
+li button:hover{text-decoration:none}
+.still:after{content:'';position:absolute;inset:0;border:3px solid transparent}
+[aria-current=true] .still:after{border-color:#9c5932}
+.still b{position:absolute;left:0;bottom:0;background:#101c1bd9;font:12px var(--mono);color:var(--paper);padding:4px 8px}
+[aria-current=true] .still b{background:#9c5932}
+.shot{display:flex;justify-content:space-between;align-items:baseline;gap:5px;margin:8px 0 0;line-height:1.35;font-size:14px}
+.shot em{font:12px var(--mono);color:#566760;white-space:nowrap}
+.summary{max-width:67em;color:#415449;line-height:1.8;font-size:14px;margin:0 0 19px}
+.materials{display:grid;grid-template-columns:1.2fr 1fr .97fr;gap:4%;margin:30px 0}
+.materials h3{font-size:14px;letter-spacing:.13em;border-bottom:1px solid var(--hair);padding:0 0 12px}
+.materials a{display:block;padding:.39em 0;font-size:14px}
+.materials a:after{content:' ↗';font:12px var(--mono);color:var(--bronze)}
+footer{border-top:1px solid var(--ink);padding-top:18px;color:#43544f;display:flex;align-items:flex-start;gap:22px;font-size:13px}
+footer>span:first-child{flex:1}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px}
+.photos a{font-size:13px}
+.photos img{display:block;width:100%;aspect-ratio:16 / 9;object-fit:cover;margin-bottom:6px}
+summary{cursor:pointer;padding:15px 0;font-size:15px}
+details[open] summary{padding-bottom:20px}
+time{font-family:var(--mono)}
+@media(max-width:1050px){body{padding:24px 3.7vw}h1 span{display:block;margin:7px 0 0;font-size:10px}.shot{font-size:13px}.line{height:52px}.controls{gap:9px}.legend{gap:9px}.kicker{font-size:11px}#xyz{font-size:12px}ol{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:780px){main{display:block}body{padding:20px 4.5vw}header{gap:10px}h1{font-size:26px}h1 span{font-size:8px;letter-spacing:.13em}header nav{font-size:13px;gap:10px}#locale{font-size:14px;padding-left:10px}.line .kicker{font-size:11px}.line{height:51px}#tc{font-size:13px}#xyz{padding-top:9px}.map{max-width:100%}#transport button{width:32px;height:32px}#transport{gap:5px}.chapter{padding-top:14px;gap:9px}#spoken{font-size:15px}#readout{font-size:11px}aside{margin-top:10px;border-top:1px solid var(--hair)}ol{grid-template-columns:repeat(3,1fr);gap:15px 9px}.shot{flex-wrap:wrap}.materials{grid-template-columns:1fr 1fr;gap:15px;margin-bottom:26px}.photos{grid-template-columns:repeat(2,1fr);gap:11px}footer{display:block}footer>span{display:block;margin-bottom:10px}}
+@media(max-width:490px){ol{grid-template-columns:repeat(2,1fr)}header nav a:first-child{display:none}.materials{grid-template-columns:1fr}.chapter{min-height:112px}.summary{font-size:13px}#spoken{padding-top:4px}h2{font-size:22px}}
+#phrases>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:15px;align-items:center;border-top:1px solid var(--hair);padding:.9em 0}
+#phrases small{font:13px var(--mono);color:var(--bronze)}
+#phrases button{min-width:4.4em;margin-right:6px;font-size:14px;border:1px solid var(--hair);padding:6px}
+#phrases [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#reader{display:block;width:min(100%,560px);margin:16px 0 10px}
+@media(max-width:720px){#phrases>div{grid-template-columns:43px 1fr;gap:11px}#phrases>div>div{grid-column:1/-1}#phrases button{min-width:25%}}
+</style>
+</head><body>
+<header>
+<h1>风过木铎<span>A LESSON REMEMBERED</span></h1>
+<nav>
+<a href="BNU_Campus_4K.mp4" data-en="UHD film">4K 正片</a>
+<a href="BNU_Campus.blend" data-en="Blender scene">三维工程</a>
+<button id="locale" aria-label="English / 中文">English</button>
+</nav></header>
+<main>
+<section>
+<div class="line"><span class="kicker" data-en="HAIDIAN  /  BEIJING NORMAL UNIVERSITY">北京师范大学　/　海淀校本部</span><span id="tc">00:00:00:00</span></div>
+<video id="film" controls preload="metadata" playsinline poster="review/Film/01.jpg" src="BNU_Preview_1080p.mp4"></video>
+<div class="chapter"><span id="sequence"></span><div id="label"><h2 id="name"></h2><div id="readout"></div><div id="spoken" aria-label="旁白 / Narration"></div></div>
+<div id="transport"><button id="prev" aria-label="前一镜 / Previous shot">←</button><button id="next" aria-label="后一镜 / Next shot">→</button></div></div>
+</section>
+<aside>
+<div class="line"><span class="kicker" data-en="CAMERA POSITION">机位与视向</span><div class="controls"><button id="ortho" aria-pressed="true" data-en="Overhead">俯视</button><button id="schematic" aria-pressed="false" data-en="Plan">平面</button><button id="closer" aria-pressed="false" data-en="Detail">局部</button></div></div>
+<div class="map"><img src="review/Plan_Campus.jpg" id="plan" alt="海淀校本部三维场景总平面 / Haidian campus plan">
+<svg viewBox="0 0 1160 1160" id="needle">
+<g id="trail" stroke-linejoin="round" stroke-linecap="round"></g>
+<g id="focus"><circle r="10" fill="#f4d589" stroke="#584221" stroke-width="4"/><circle r="21" fill="none" stroke="#f4d589" stroke-width="3"/></g>
+<g id="scope"><path id="cone" fill="#ffcf84" fill-opacity=".28" stroke="#fff4ce" stroke-opacity=".86" stroke-width="2.3"/><path d="M0,-37 L10,-17 L-10,-17Z" fill="#f9ebc5"/><circle r="13" fill="#9d351d" stroke="#fff9ec" stroke-width="5"/></g></svg>
+<a href="review/Plan_Campus.jpg" id="mapLink" target="_blank" rel="noopener" aria-label="大图 / Full resolution">↗</a>
+</div>
+<div id="xyz"></div><div class="legend"><span data-en="Lens">摄影机</span><span data-en="Focus point">对焦点</span><span data-en="Path in plan view">水平运动轨迹</span></div>
+</aside></main>
+<section class="band">
+<div class="line"><h3 data-en="Twelve shots">十二镜</h3><span class="minor">24 FPS　/　00:01:00:00</span></div>
+<ol id="shots"></ol>
+</section>
+<details class="band"><summary data-en="Roads and pedestrian views">道路与步行视角</summary>
+<p class="summary" data-en="Independent views from the same model. The road layout combines a campus plan with archival photographs. Widths and paving details are estimates.">以下机位均来自同一工程。道路按校园图和不同时期的照片复核，路宽、树位和铺装细节采用估算值。</p>
+<div id="photos" class="photos"></div></details>
+<details class="band" id="metal"><summary data-en="Inscriptions and metalwork · 16 views">题字与金工 · 十六个补拍机位</summary>
+<p class="summary" data-en="Follow the roll of the raised seal into the copper sheet. Look through the library emblem at the joints in the stone. A temporary lamp reveals the two supports behind the academy plaque. Mounting details are estimates. Select a view for full resolution.">看篆书边缘如何落回铜面，透过镂空校徽找墙缝。两张背架照片在匾后临时打灯，支撑构造为推断。点图查看大图。</p>
+<div class="photos">
+<a href="review/Profiles51/01.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/01.jpg"><span data-en="Muduo · seal">木铎 · 师大</span></a>
+<a href="review/Profiles51/02.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/02.jpg"><span data-en="Rolled shoulder">字缘落坡</span></a>
+<a href="review/Profiles51/03.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/03.jpg"><span data-en="Meander band">环带与回纹</span></a>
+<a href="review/Profiles51/15.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/15.jpg"><span data-en="Bosses and rods">铎乳与贯杆</span></a>
+<a href="review/Profiles51/04.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/04.jpg"><span data-en="Jingshi Academy">京师学堂 · 正面</span></a>
+<a href="review/Profiles51/05.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/05.jpg"><span data-en="Raised lettering">铜字侧刃</span></a>
+<a href="review/Profiles51/06.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/06.jpg"><span data-en="Rake and supports">匾额倾角与下托</span></a>
+<a href="review/Profiles51/12.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/12.jpg"><span data-en="Main entrance">门槛与踏步 · 主楼</span></a>
+<a href="review/Profiles51/13.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/13.jpg"><span data-en="Upper arm · lit test">上支臂 · 检查灯</span></a>
+<a href="review/Profiles51/14.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/14.jpg"><span data-en="Lower seat · lit test">下托脚 · 检查灯</span></a>
+<a href="review/Profiles51/07.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/07.jpg"><span data-en="Open badge">图书馆 · 镂空校徽</span></a>
+<a href="review/Profiles51/08.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/08.jpg"><span data-en="Steel rings and wall">双环与墙面</span></a>
+<a href="review/Profiles51/09.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/09.jpg"><span data-en="Library lettering">馆名笔画</span></a>
+<a href="review/Profiles51/10.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/10.jpg"><span data-en="Spacers and studs">字背与固定件</span></a>
+<a href="review/Profiles51/11.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/11.jpg"><span data-en="Letters and emblem">馆名与校徽</span></a>
+<a href="review/Profiles51/16.jpg" target="_blank" rel="noopener"><img loading="lazy" alt="" src="review/Profiles51/16.jpg"><span data-en="Library oblique">图书馆 · 斜视</span></a>
+</div>
+<p class="summary"><a href="review/Profiles51/Muduo.csv" download data-en="491-point section · CSV">木铎横断面 · 491 点</a>　<a href="review/Profiles51/profiles.json" data-en="Clearance and opening tests">退距与透空检测</a>　<a href="review/Acceptance.txt" data-en="Review criteria">评审标准</a></p>
+</details>
+<details class="band" id="listening"><summary data-en="Listening room · five passages">逐句听辨 · 五段旁白</summary>
+<p class="summary" data-en="Hear the continuous take, the edited voice or the film mix. In the last passage, listen for the breath before the map unfolds. The original clock differs from film time.">同一句话可以先听原始通读，再听剪辑后的干声和混音。最后一句，留意“要找他们”和“就得慢慢铺开”之间的气口。时间码按成片标注。</p>
+<div id="phrases"></div>
+<audio id="reader" controls preload="none" aria-label="逐句试听 / Phrase player"></audio>
+<p class="summary" id="hearing" aria-live="polite"></p>
+</details>
+<div class="materials">
+<section><h3 data-en="Film and captions">成片与字幕</h3>
+<a href="BNU_Campus_4K.mp4" data-en="UHD master · 24 fps">4K 正片 · 24 帧/秒</a>
+<a href="BNU_Campus_Clean_4K.mp4" data-en="UHD clean picture · two mixes">4K 无字版 · 双音轨</a>
+<a href="captions/Wind.zh-Hans.srt" download data-en="Chinese subtitles">中文字幕</a>
+<a href="captions/Wind.en.srt" download data-en="English subtitles">英文字幕</a></section>
+<section><h3 data-en="Sound">声音</h3>
+<a href="audio/Master.wav" data-en="Final mix · 48 kHz">完整混音 · 48 kHz</a>
+<a href="audio/HalfStep.wav" data-en="Score · Half a Step">配乐《半步》</a>
+<a href="audio/Narration.wav" data-en="Mandarin narration">中文独白</a>
+<a href="assets/voice/read.wav" data-en="Unedited reading · 25 s">原始通读 · 25 秒</a>
+<a href="audio/Foley.wav" data-en="Ambience and foley">环境与拟音</a></section>
+<section><h3 data-en="Production notes">制作记录</h3>
+<a href="Review.html" data-en="Screening room · A/B">审片室 · 逐帧对照</a>
+<a href="Iterations.txt" data-en="Iterations and review">逐轮改进与盲审</a>
+<a href="Rebuild.txt" data-en="Tools and rebuild">工具与重建方式</a>
+<a href="Credits.txt" data-en="Research and credits">资料与署名</a>
+<a href="review/cameras.csv" data-en="All 1,440 camera transforms">逐帧相机位置</a></section>
+</div>
+<footer><span data-en="An independent 3D study of Beijing Normal University. The camera paths and lighting are designed. The narration is synthesized. Some buildings, planting and surrounding streets are approximate.">北京师范大学校园三维影像习作，非校方出品。镜头、光照与音响为创作设计，旁白由语音合成。部分建筑、植被与外围街区为近似复原。</span><span class="minor">BLENDER　/　CYCLES</span></footer>
+<script>
+const D=__SHOT_DATA__;
+const el=id=>document.getElementById(id),vid=el('film'), svg='http://www.w3.org/2000/svg',num=n=>String(n).padStart(2,'0')
+const labels=[['晨曦路口','Chenxi junction'],['京师路北望','Jingshi Road'],['晨曦路东段','East Chenxi Road'],['立身路','Lishen Road'],['学五东路','Dormitory lane'],['双场之间','Between the tracks'],['金声路','Jinsheng Road'],['木铎路','Muduo Road'],['学院南路天桥','Xueyuan South footbridge'],['双场与体育馆','Stadiums and gym'],['京师路与晨曦路','Jingshi and Chenxi roads'],['京师广场南侧','South of the square']]
+let L=0,active=-1,plan=false,detail=false
+const i18n=Array.from(document.querySelectorAll('[data-en]')).map(v=>[v,v.textContent,v.dataset.en])
+function pick(j){vid.currentTime=(D.shots[j].start+2)/24;update(vid.currentTime,true)}
+const reading=el('reader')
+let limit=0,playToken=0,raf=0
+const versions=[['原读','Raw','assets/voice/read.wav'],['干声','Voice','audio/Narration.wav'],['混音','Mix','audio/Master.wav']]
+const phraseTimes=[[0,5.43,2.94,9.56,0,2],[5.55,12.47,11.25,19.15,2,4],[13.75,17.21,23.67,28.17,4,5],[17.72,21.78,37.58,43.15,5,7],[21.83,25.44,49.34,54.45,7,8]]
+function stopReading(){
+  playToken++
+  reading.pause()
+  cancelAnimationFrame(raf)
+  el('phrases').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'))
+}
+function listenPart(i,k,b){
+  const replay=b.getAttribute('aria-pressed')==='true'&&!reading.paused
+  stopReading()
+  if(replay)return
+  vid.pause()
+  const token=playToken
+  const row=phraseTimes[i],t=k?row[2]:row[0]
+  limit=row[k?3:1]
+  b.setAttribute('aria-pressed','true')
+  el('hearing').textContent=num(i+1)+'　'+versions[k][L]
+  if(reading.getAttribute('src')!==versions[k][2])reading.src=versions[k][2]
+  reading.currentTime=t
+  function tick(){
+    if(token!==playToken)return
+    if(!reading.seeking && reading.currentTime>=limit){stopReading();return}
+    raf=requestAnimationFrame(tick)
+  }
+  reading.play().then(tick).catch(()=>{
+    if(token===playToken)el('hearing').textContent=L?'Open the WAV links below.':'请用下方的声音文件链接试听。'
+  })
+}
+function buildPhrases(){
+  stopReading()
+  el('hearing').textContent=''
+  el('phrases').replaceChildren()
+  phraseTimes.forEach((a,i)=>{
+    const box=document.createElement('div'),txt=document.createElement('span'),codes=document.createElement('small'),buttons=document.createElement('div')
+    codes.textContent='00:'+num(Math.floor(D.words[a[4]][0]))+'　'
+    txt.textContent=L?D.eng.slice(a[4],a[5]).join(' '):D.words.slice(a[4],a[5]).map(r=>r[2]).join('')
+    for(let k=0;k<3;k++){
+      const b=document.createElement('button');b.type='button';b.textContent=versions[k][L];b.setAttribute('aria-pressed','false')
+      b.setAttribute('aria-label',num(i+1)+' '+b.textContent);b.onclick=()=>listenPart(i,k,b);buttons.append(b)
+    }
+    box.append(codes,txt,buttons);el('phrases').append(box)
+  })
+}
+vid.addEventListener('play',stopReading)
+reading.addEventListener('ended',stopReading)
+reading.addEventListener('play',()=>vid.pause())
+el('listening').ontoggle=()=>{if(!el('listening').open)stopReading()}
+
+function build(){
+  buildPhrases()
+  el('shots').replaceChildren()
+  D.shots.forEach((sh,i)=>{
+    const item=document.createElement('li'),b=document.createElement('button')
+    b.innerHTML='<div class="still"><img loading="lazy" alt="" src="review/Film/'+num(i+1)+'.jpg"><b>'+num(i+1)+'</b></div><div class="shot"><span>'+sh.label[L]+'</span><em>'+num(Math.floor(sh.start/1440))+':'+num(Math.floor(sh.start/24)%60)+'</em></div>'
+    b.addEventListener('click',()=>pick(i)); item.appendChild(b);el('shots').appendChild(item)
+  })
+  el('photos').replaceChildren()
+  labels.forEach((n,i)=>{const a=document.createElement('a');a.href='review/Street/'+num(i+1)+'.jpg';a.target='_blank';a.rel='noopener';a.innerHTML='<img loading="lazy" alt="" src="'+a.href+'">'+num(i+1)+'　'+n[L];el('photos').append(a)})
+  i18n.forEach(x=>{x[0].textContent=x[L+1]})
+  document.documentElement.lang=L?'en':'zh-Hans'
+  document.body.classList.toggle('en',L==1);el('locale').textContent=L?'中文':'English'
+  update(vid.currentTime,true)
+}
+function drawMap(){
+  const src=detail?'review/Plan_Jingshi.jpg':(plan?'review/Site.'+(L?'en':'zh-Hans')+'.svg':'review/Plan_Campus.jpg')
+  el('plan').src=src;el('mapLink').href=src
+  el('needle').setAttribute('viewBox',detail?'522 497 436 436':'0 0 1160 1160')
+  el('ortho').setAttribute('aria-pressed',String(!plan&&!detail));el('schematic').setAttribute('aria-pressed',String(plan&&!detail))
+  el('closer').setAttribute('aria-pressed',String(detail))
+}
+function update(time,refresh){
+  let f=Math.min(1439,Math.max(0,Math.floor(time*24+.0001)))
+  const j=D.shots.findIndex(s=>s.end>f),sh=D.shots[j],p=D.poses[f]
+  if(active!==j||refresh){
+    active=j
+    el('name').textContent=sh.label[L];el('sequence').textContent=num(j+1)
+    el('readout').textContent=sh.lens+' mm　 ƒ/'+sh.aperture+'　 '+num(Math.floor(sh.start/24))+':'+num(sh.start%24)+' – '+num(Math.floor((sh.end-1)/24))+':'+num((sh.end-1)%24)
+    Array.from(el('shots').querySelectorAll('button')).forEach((b,i)=>{b.setAttribute('aria-current',String(i===j))})
+    el('closer').hidden=!(p[0]>544&&p[0]<926&&p[1]>523&&p[1]<901)
+    if(el('closer').hidden)detail=false
+    drawMap()
+    const trail=el('trail');trail.replaceChildren()
+    const points=D.poses.slice(sh.start,sh.end).map(z=>z[0]+','+z[1]).join(' ')
+    for(const pair of [['#28433e',9],['#f7e5bf',4]]){
+      const path=document.createElementNS(svg,'polyline');for(const [k,v] of Object.entries({points,stroke:pair[0],'stroke-width':detail?pair[1]*.52:pair[1],fill:'none'}))path.setAttribute(k,v);trail.appendChild(path)
+    }
+    const r=114*18/sh.lens
+    el('cone').setAttribute('d','M0 0 L'+(-r)+' -114 L'+r+' -114 Z')
+  }
+  el('tc').textContent='00:00:'+num(Math.floor(f/24))+':'+num(f%24)
+  el('xyz').textContent='X '+(p[0]-814).toFixed(1)+'　Y '+(855-p[1]).toFixed(1)+'　Z '+p[2].toFixed(2)+' m'
+  const v=D.words.findIndex(a=>a[0]<=time&&a[1]>=time)
+  el('spoken').textContent=v<0?'':(L?D.eng[v]:D.words[v][2])
+  el('scope').setAttribute('transform','translate('+p[0]+','+p[1]+') rotate('+p[3]+') scale('+(detail?.48:1)+')')
+  const rad=p[3]*Math.PI/180
+  const k=D.vectors[f],q=[p[0]+k[0],p[1]+k[1]]
+  el('focus').setAttribute('transform','translate('+q.join(',')+') scale('+(detail?.44:1)+')')
+}
+for(const [id,fn] of [['locale',()=>{L=1-L;build()}],['next',()=>pick((active+1)%12)],['prev',()=>pick((active+11)%12)],['ortho',()=>{plan=detail=false;update(vid.currentTime,true)}],['schematic',()=>{plan=true;detail=false;update(vid.currentTime,true)}],['closer',()=>{detail=!detail;update(vid.currentTime,true)}]])el(id).addEventListener('click',fn)
+vid.addEventListener('seeked',()=>update(vid.currentTime))
+vid.addEventListener('timeupdate',()=>{if(vid.paused||!vid.requestVideoFrameCallback)update(vid.currentTime)})
+if(vid.requestVideoFrameCallback){function show(t,meta){update(meta.mediaTime);vid.requestVideoFrameCallback(show)}vid.requestVideoFrameCallback(show)}
+build()
+</script></body></html>

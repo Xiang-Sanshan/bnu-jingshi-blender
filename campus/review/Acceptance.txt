@@ -1,0 +1,34 @@
+风过木铎   /   A LESSON REMEMBERED
+第二次审查办法   /   SECOND REVIEW PROTOCOL
+
+起因
+第一轮用一秒片段判断是否像现场摄影，没能查出匾额的退距、题字的笔锋和木铎上的纵纹。旧旁白分句过碎，短样本也掩盖了在六个镜头上不断重复的语调。以下办法从 R41 开始执行。新结果和旧判断分别记录。
+The original one-second tests missed the depth of the plaque, the cut of the letters and the apparent grain on the monument. They also masked the repetitive phrasing of the first narration. From R41, the new findings are reported separately.
+
+一  空间与材质
+每个重点拆成六项，每项 0–10。0 表示缺失或相反，5 表示看得懂但有明显偏差，8 表示在所测尺度可信，10 表示对照中没有发现可见偏差。无法验证的项目写明未知。不得用总分或平均数掩盖错误。发现错字、悬空、穿透、假投影、该透空处变为实底、与实物明显不符的材质或明显闪烁，一律回改。
+1  正面轮廓。查字形、笔势、比例和原物辨识特征。
+2  侧面构造。查前脸、侧刃、字背和承板之间的距离与顺序，或铎体与篆字的连续性。
+3  受力连接。查固定脚、挂架、底板、墙体，或铜杆与球体连接。用构建尺寸或截面验证，区分推断和测量。
+4  光与表面。对照粗糙度、氧化或反光、接触阴影、笔锋处的高光宽度。
+5  重点细部。图书馆另查校徽开口、环形铭文和中央形象；学堂另查匾框和托件；木铎另查回纹、贯杆和铎乳。
+6  连续观察。比较镜头运动中的遮挡、反射、焦点和稳定性。特别检查缩小后看不出的细线。
+至少一名未建模的独立评审检查实景和补拍角度，另用未标明来源的动态片段单独判断观感。标明评审看过哪些材料。评审为 AI，评分属于观感判断，不能证明实景拍摄。
+
+I  Form and material
+Report six individual scores on a 0–10 scale. Missing or contradicted = 0. Recognisable but visibly inaccurate = 5. Convincing at the tested scale = 8. No discrepancy seen in comparison = 10. Record unknowns. No averaging away failures. Wrong characters, floating or penetrating parts, fake projection, filled voids, a clearly wrong material or visible flicker require another pass.
+1  Frontal silhouette, calligraphic gesture, proportions and identifying marks.
+2  Side section and distance from face to return, rear, backing and wall, or continuity of the raised seal.
+3  Physical connections, fixings, brackets, signboard, wall or rod and boss joints. Check dimensions or sections and flag estimates.
+4  Surface and light, including roughness, oxidation, reflection, contact shadows and tip highlights.
+5  Distinctive details. Check the library badge separately, including the openings, inscription and central device. Check the academy border and brackets and the monument fretwork, rods and bosses.
+6  Occlusion, reflection, focus and temporal stability under camera travel. Revisit thin lines at higher resolution.
+An independent AI reviewer checks reference material and new angles. A separate unlabelled motion test assesses photographic plausibility. List the inputs. Ratings express perception only.
+
+二  声音与文字
+逐段记录误读、断句、重音、换气、音色连续性和自然度，最后连听全片。单列历史依据、文学性、中文口语节奏、声画关系。史实错置、断词、错读、配音忽变、乐声遮字均须重做。通读稿件和连续听音分开检查。分数附听辨依据或具体时点。
+重点听同一句里的词与词怎样相连，特别是专名内部、动词与宾语间、助词与相邻实词之间。先不看稿听干声，再看文本复听。标明造成断裂感的词组、时间点、连读时的音高与速度变化，回到整句试读。低电平片段和语音识别时点只用于定位。塞音闭塞、清辅音与语义停顿需分别听辨，低电平本身不能判为断句错误。跨镜停顿长度不能代替这项检查。
+
+II  Voice and text
+Check pronunciation, phrasing, stress, breath, vocal consistency and naturalness across passages, then across the complete mix. Judge historical grounding, literary quality, Mandarin cadence and picture relation separately. Misplaced historical claims, clipped words, wrong readings, abrupt vocal changes or masking require correction. Review the script and continuous audio separately. Support opinions with specific examples or timestamps.
+Listen to the isolated reading without the text, then follow the words. Report word-level discontinuities within a sentence, particularly inside names, verb phrases and around grammatical particles. Note any reset of pitch or tempo. Re-record the sentence if needed. Quiet intervals and CTC timestamps are locators. Inspect possible stop closures and unvoiced consonants before attributing silence to a break. The duration between shots is a separate issue.

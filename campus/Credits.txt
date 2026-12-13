@@ -1,0 +1,129 @@
+风过木铎   /   A LESSON REMEMBERED
+制作资料与署名   /   SOURCES AND CREDITS
+
+01   项目   /   Project
+
+《风过木铎》是《木铎金声 · 京师广场》三维场景的校园扩建与新剪辑。制作采用 Blender、Python、Cycles 和 FFmpeg，研究、编程和评审有 AI 辅助。校名、雕塑、题字与建筑原作均归相应权利人。创作团队未受校方委托，影片没有校方背书。片中地点源于北京师范大学海淀校本部，没有在多个校区间拼接镜头。
+A Lesson Remembered is an independent extension of the Muduo · Jingshi Square 3D project. Research, coding and reviews used AI assistance. The film depicts the Haidian campus. It makes no claim of institutional endorsement. The link below identifies the originating project. The campus edition is released as v2.0.0 of that project.
+
+原项目   /   Originating project
+https://github.com/Xiang-Sanshan/bnu-jingshi-blender
+
+本项目可授权的原创模型和文档沿用 CC BY 4.0。建议署名为“《风过木铎》及《木铎金声 · 京师广场》项目”，附原项目链接、许可链接和所作更改。源代码沿用 GPL-3.0-or-later。许可全文在 LICENSES。校徽、校名标识、原雕塑、题字、国旗图案、建筑设计、字体和第三方素材各自有独立的权利和使用边界。本项目没有为这些内容另行授予许可。影片与配音不包含在上述模型和文档的许可承诺中。
+Original, licensable modelling and documentation are provided under CC BY 4.0. Suggested attribution is “A Lesson Remembered and Muduo · Jingshi Square projects”, followed by the originating link, licence and an indication of changes. Source code follows GPL-3.0-or-later. See LICENSES. These terms do not grant additional rights over depicted sculpture, calligraphy, insignia, flag designs, architecture, system fonts or external assets. The model and documentation grant does not extend to the finished film or synthesized voice.
+https://creativecommons.org/licenses/by/4.0/
+https://www.gnu.org/licenses/gpl-3.0.html
+
+02   校史与空间   /   History and setting
+
+旁白以北京三处校址为线索。1902 年 12 月，京师大学堂师范馆在景山东街开学。师大后来在和平门外办学，20 世纪 50 年代各系陆续迁入北太平庄。两张地图是对几代教师去向的文学想象。这里讲的是在京校址的片段，抗战中的西迁、复校与其他分支可查校史。画面是今天海淀校园的艺术重建，京师学堂与开学旧址分属不同地点和时期。早期预览的《论语》、校训和“半步”情节仅作版本记录。
+The narration follows three Beijing addresses. The teachers’ school opened on Jingshan East Street in December 1902. The university later had a campus outside Hepingmen and moved in stages to Beitaipingzhuang in the 1950s. The two maps are a literary image of teachers’ journeys. The account is selective. BNU’s history also covers the wartime move west, the return to Beijing and other branches. The film shows a reconstruction of present-day Haidian. Jingshi Academy is distinct from the original school site. The Analects, motto and “half step” story belong to earlier cuts.
+https://news.bnu.edu.cn/pt/mtsd/129372.htm
+https://sdxs.bnu.edu.cn/bnxsz/gybz/63785.html
+https://sdxs.bnu.edu.cn/xsyj/sdsj/70766.html
+https://brs.bnu.edu.cn/gk/lxwm/index.htm
+https://sdxs.bnu.edu.cn/xsyj/yjcg/242781.html
+https://www.bnu.edu.cn/xxgk/xsyg/index.htm
+https://www.bnu.edu.cn/bsgs/ehw/87244.htm
+https://english.bnu.edu.cn/about/generalinformation/index.htm
+
+校方地图、历史影像、校园新闻及公开照片用于核对方位、轮廓、年代和植物。所有地面、校园建筑、植物与演员在可更换机位的三维空间内。实拍校园图没有贴到镜头前或用于遮挡未建模的校园。HDRI 提供天空、照明与反射。空气透视在合成节点里按每个像素对应的场景距离计算。
+Campus plans, historical imagery, news and photography informed the proportions, orientation and planting. The ground, architecture, vegetation and actors are built in a continuous 3D scene. Campus reference photographs were not inserted as camera plates. Sky panoramas supply the sky, illumination and reflection environment. Atmospheric perspective is composited from scene distance.
+
+校园图与全景   /   Campus plan and overview
+https://www.bnu.edu.cn/map/
+https://www.bnu.edu.cn/map/images/map.jpg
+https://www.bnu.edu.cn/map/images/map1.jpg
+https://lils.bnu.edu.cn/images/dt.png
+https://gjzw.bnu.edu.cn/images/2026-01/b3cfc69df8734f8eb9e1b9dfb7a55ef6.png
+
+木铎、题刻、校徽与建筑   /   Copper monument, inscriptions, emblem and architecture
+https://kqh.me/column1/21/
+https://www.bnu.edu.cn/bsgs/86908.htm
+https://zjw.beijing.gov.cn/bjjs/gcjs/kjzc/gzxx/319879/index.shtml
+
+北师景园荟、牡丹园、校园道路与改造   /   Gardens, campus roads and works
+https://xyh.bnu.edu.cn/docs/2022-03/950f113ea8204ff0bbe913ee2503b40b.pdf#page=14
+https://xyh.bnu.edu.cn/docs/2022-03/950f113ea8204ff0bbe913ee2503b40b.pdf#page=16
+https://p9.itc.cn/q_70/images03/20201216/a843df50aa6a41a0adfce36c3651ad22.jpeg
+https://www.bnu.edu.cn/bsgs/86908.htm
+https://iso.bnu.edu.cn/uploads/201512/17/FC17225309271157.jpg
+https://ggwy.bnu.edu.cn/images/content/2016-09/20160926170105524322.jpg
+https://news.bnu.edu.cn/images/2025-04/97e10ab9179349a7afea0e42b687805d.jpg
+https://phil.bnu.edu.cn/images/2024-08/unpub_b690c0f78b0b43de9c1cdae06482966a.jpg
+https://news.bnu.edu.cn/zx/zhxw/a9fcc59fb7554096912b9708d711b3c9.htm
+https://news.bnu.edu.cn/zx/zhxw/dc5bd5febc1a461da71bdf60198b8495.htm
+https://news.bnu.edu.cn/zx/zhxw/4b35d1d48ceb4a6f99a0badbe80245d9.htm
+https://zwb.bnu.edu.cn/xwzx/xwdt/ed7962a2209b44bd906e2fe3bc739a76.htm
+
+京师学堂与交叉口参考影像   /   Academy and junction reference
+rheins, Jingshi Academy, May 2014. Wikimedia Commons via Panoramio. CC BY 3.0. Photographic reference only.
+https://commons.wikimedia.org/wiki/File:京师学堂_-_Jingshi_Academy_-_2014.05_-_panoramio.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+点位对照   /   Point and alignment cross-check
+© OpenStreetMap contributors, ODbL. https://www.openstreetmap.org/copyright
+其他依据和不确定性见 src/roads_*.txt 和 src/*_notes.txt。部分历史照片早于路面翻修，施工和绿化记录的时间各异。各模块的说明记载了开发时的判断，后续修订以 Iterations.txt 为准。
+Additional references and uncertainties are recorded in src/roads_*.txt and src/*_notes.txt. These module notes date from different production stages. See Iterations.txt for later changes.
+
+03   环境与材料   /   Environment and materials
+
+下列天空、砂石、草坪和混凝土照片纹理由 Poly Haven 提供。文件使用 CC0。四张天空贴图均已与发布文件的 MD5 核对。正片主要使用 amber 和 sky48。dawn 和 dusk 留给工程重打光。
+Poly Haven assets under CC0. HDRI checksums were matched to the source catalogue. The edit uses amber and sky48. The two other skies are available for relighting.
+https://polyhaven.com/license
+
+amber.hdr   Qwantani Morning (Pure Sky), 4K, Jarod Guest
+https://polyhaven.com/a/qwantani_morning_puresky
+sky48.hdr   Kloofendal 48d Partly Cloudy (Pure Sky), 8K, Greg Zaal and Jarod Guest
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+dawn.hdr   Qwantani Sunrise (Pure Sky), 4K, Greg Zaal and Jarod Guest
+https://polyhaven.com/a/qwantani_sunrise_puresky
+dusk.hdr   Kloppenheim 06 (Pure Sky), 4K, Greg Zaal and Jarod Guest
+https://polyhaven.com/a/kloppenheim_06_puresky
+stone.jpg   https://polyhaven.com/a/concrete_floor_02
+turf.jpg   https://polyhaven.com/a/leafy_grass
+gravel.jpg   https://polyhaven.com/a/gravelly_sand
+
+04   配乐与声音   /   Music and sound
+
+《半步》为全片另写的配乐，以 D 羽五声材料组织古筝、二胡、笛子、低弦、弦群、锣、定音鼓和框鼓。66 个单音样本的来源、校验值和音高记录在 src/orchestra.json。单音经过重采样、调弦、包络、滑音、分层、混响及动态处理。没有使用上一版的钢琴曲。
+Half a Step is an original score. The instrumental palette includes guzheng, erhu, dizi, low strings, ensemble strings, gong, timpani and frame drum. Source URLs and SHA-256 values for the 66 single notes are in src/orchestra.json. The notes were tuned, shaped, layered and spatialized for this film.
+
+古筝   /   Guzheng, Pufermufin, via XSXB-Band-Samples, CC0
+https://github.com/sparklecatta-lang/XSXB-Band-Samples
+https://github.com/sparklecatta-lang/XSXB-Band/blob/main/docs/REALISM-SOURCES.md
+二胡（CC0 示例，完整清单见 src/orchestra.json）   /   Erhu sample source (CC0, full list in src/orchestra.json), tarane468, Freesound
+https://freesound.org/people/tarane468/sounds/467484/
+笛子（CC0 示例，完整清单见 src/orchestra.json）   /   Dizi sample source (CC0, full list in src/orchestra.json), Hypnotriod, Freesound
+https://freesound.org/people/Hypnotriod/sounds/384952/
+弦乐   /   Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+https://github.com/sgossner/VSCO-2-CE
+打击乐   /   Versilian Community Sample Library, CC0
+https://github.com/sgossner/VCSL
+
+环境底声采自下列 CC0 录音，经剪辑、滤波与声像处理，并叠加原创风声、铃声、脚步、布响等拟音。没有使用北师大的同期录音。
+Atmospheres are edited from the following CC0 sources, with synthesized wind, bells, footsteps and fabric. No on-campus production audio was recorded.
+Thimras, Park ambiences, park_ambience_birds.wav
+https://opengameart.org/content/park-ambiences
+Anya_Media, empty city park.wav
+https://freesound.org/people/Anya_Media/sounds/529714/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+普通话旁白   /   Mandarin narration
+本版普通话旁白使用 Qwen3-TTS VoiceDesign 本地生成。声线由文字设定，没有真人录音参照。初始整段、设置和剪辑分别保存在 assets/voice/read.wav、src/reading.json 和 src/documentary.py。未打包合成模型、语音识别模型和推理程序。
+The Mandarin narrator uses a voice designed from a text description. There was no human reference recording. The continuous take, settings and edit are supplied. Weights and inference tools are separate.
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF/tree/b7ee2e8c7459c3bea99da23e3d178125a7d1713c
+https://github.com/ServeurpersoCom/qwentts.cpp/tree/2edb35f87b709a070b2d5379f77e5c52a1daa585
+
+早期样片   /   Earlier preview narration
+Kokoro-82M v1.1-zh via sherpa-onnx, local inference, stock speaker 88. Only rendered takes and the original copy are included. Model weights, system fonts and external software are not bundled.
+https://k2-fsa.github.io/sherpa/onnx/tts/all/Chinese-English/kokoro-multi-lang-v1_1.html
+https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+https://github.com/k2-fsa/sherpa-onnx
+
+05   工具与方法   /   Tools and technique
+Blender Cycles motion blur   https://docs.blender.org/manual/en/latest/render/cycles/render_settings/motion_blur.html
+Blender colour management   https://docs.blender.org/manual/en/latest/render/color_management.html
+FFmpeg   https://ffmpeg.org/ffmpeg-filters.html
+复现步骤、自定义脚本和运行环境见 Rebuild.txt。See Rebuild.txt for scripts and configuration.

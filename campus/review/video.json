@@ -1,0 +1,74 @@
+{
+  "file": "BNU_Campus_4K.mp4",
+  "bytes": 539623395,
+  "tracks": [
+    {
+      "kind": "vide",
+      "codec": "avc1",
+      "samples": 1440,
+      "duration": 60.0,
+      "width": 3840,
+      "height": 2160,
+      "fps": 24.0
+    },
+    {
+      "kind": "soun",
+      "codec": "mp4a",
+      "samples": 2814,
+      "duration": 60.02133333333333,
+      "sample_rate": 48000
+    },
+    {
+      "kind": "soun",
+      "codec": "mp4a",
+      "samples": 2814,
+      "duration": 60.02133333333333,
+      "sample_rate": 48000
+    }
+  ],
+  "decoded_frames": 1440,
+  "luma_range": [
+    0.0,
+    127.43
+  ],
+  "min_spatial_std_excluding_fades": 15.0243,
+  "min_interframe_difference_excluding_fades": 0.81922,
+  "largest_11_transitions": [
+    133,
+    277,
+    397,
+    517,
+    637,
+    733,
+    841,
+    949,
+    1069,
+    1189,
+    1333
+  ],
+  "expected": [
+    133,
+    277,
+    397,
+    517,
+    637,
+    733,
+    841,
+    949,
+    1069,
+    1189,
+    1333
+  ],
+  "audio": [
+    {
+      "samples": 2880000,
+      "peak_db": -1.65,
+      "rms_db": -19.67
+    },
+    {
+      "samples": 2880000,
+      "peak_db": -1.87,
+      "rms_db": -21.07
+    }
+  ]
+}

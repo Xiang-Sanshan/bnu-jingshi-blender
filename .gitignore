@@ -1,4 +1,3 @@
-# Generated outputs belong in release assets
 *.blend
 *.blend[0-9]*
 *.blend@
@@ -18,12 +17,18 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
-/work/
-/frames/
-/dist/
-/assets/
-/audio/
-/review/Film/
-/review/Photographs/
-/review/Extra/
-/review/paths.js
+/campus/work/
+/campus/frames/
+/campus/assets/
+/campus/audio/
+/campus/Index.html
+/campus/Review.html
+/campus/review/*.jpg
+/campus/review/Profiles*/
+/campus/review/Street/
+/campus/review/Film/
+/campus/review/Rolls/
+/campus/review/NativeCheck/
+/campus/review/Iterations/
+/campus/review/Range*/
+

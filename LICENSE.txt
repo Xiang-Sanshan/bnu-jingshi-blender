@@ -1,31 +1,19 @@
-《木铎金声 · 京师广场》项目  /  Muduo · Jingshi Square project
+风过木铎  /  A Lesson Remembered    v2.0.0
 https://github.com/Xiang-Sanshan/bnu-jingshi-blender
-https://creativecommons.org/licenses/by/4.0/
-请标明修改，参见 NOTICE.txt。 / Indicate changes. See NOTICE.txt.
-
-木铎金声 · 京师广场 | Muduo · Jingshi Square
-2026 · Independent 3D reconstruction
 
 中文
-本项目只许可发布者享有且有权许可的权利。原创三维建模贡献、材质、动画、渲染图的原创部分、文档与提示词采用知识共享署名 4.0 国际许可。代码采用 GNU GPL 第 3 版或任何更新版本。不同类别各自适用，收到的对象没有附带代码时无须安装脚本。
+发布者有权许可的原创建模、材质、动画、布局、文档和提示词采用 CC BY 4.0，允许按许可署名后分享、改编和商用。请保留项目名、来源链接、许可和已有的修改记录，说明你的改动。署名示例见 SOURCE.txt。
+代码采用 GNU GPL 第 3 版或任何后续版本。许可全文见 LICENSES。
+影片、试片、配乐和合成旁白供观摩与工程核对，未随建模部分一同按 CC BY 授权。模型中内嵌的声音也按此区分。第三方素材适用各自原许可。
+原作建筑、雕塑、题刻、校名、校徽、国旗图案及字体等不在本项目新增授权范围内。使用时请另行核实相关权利及限制。本项目为独立创作，未经校方委托或背书。来源详见 campus/Credits.txt 或下载包内的 Credits.txt。
+旧版保留原有声明，参见 jingshi/LICENSE.txt 和 jingshi/NOTICE.txt。
+
+English
+The original modelling, materials, animation, layout, documentation and prompts that the publisher can license are shared under CC BY 4.0. You may share and adapt these contributions, including commercially, with attribution under the licence. Keep the project name, repository URL, licence and prior change notices. Describe your changes. See SOURCE.txt.
+Code is licensed under GNU GPL version 3 or any later version. Full terms are in LICENSES.
+The films, test footage, score and synthesized narration are provided for viewing and production review. The CC BY grant on the model excludes these works, including embedded audio. Third-party assets retain their respective licences.
+No additional rights in underlying architecture, sculpture, inscriptions, names, insignia, flag designs or fonts are granted here. Check their terms separately. This is an independent study with no institutional endorsement. See campus/Credits.txt or Credits.txt in the downloads for sources.
+The original edition retains its notices in jingshi/LICENSE.txt and jingshi/NOTICE.txt.
+
 https://creativecommons.org/licenses/by/4.0/
 https://www.gnu.org/licenses/gpl-3.0.html
-
-建议署名格式
-《木铎金声 · 京师广场》项目，项目仓库链接，CC BY 4.0，修改说明。
-请将“项目仓库链接”换为实际来源仓库网址，同时附上许可链接。通过直接传送收到且尚无仓库网址时，先保留项目名与本文件。如有改动，请标明内容并保留此前的改动说明。
-
-英文 / English
-The license covers only rights the contributor holds and can grant. Original contributions to 3D modeling, materials, animation, renders, documentation and prompts are licensed under Creative Commons Attribution 4.0 International. Project code is licensed under the GNU General Public License, version 3 or any later version. The licenses apply to different components.
-https://creativecommons.org/licenses/by/4.0/
-https://www.gnu.org/licenses/gpl-3.0.html
-
-Suggested credit
-Muduo · Jingshi Square project, source repository URL, CC BY 4.0, changes made.
-Replace “source repository URL” with the actual repository address, link the license, indicate changes and retain earlier modification notices. For a direct copy with no published URL, keep the project name and this notice.
-
-权利范围 / Scope
-学校、雕塑、题字、校名校徽、建筑设计、国旗及第三方素材的原有权利或使用限制不因本许可改变。项目未经校方委托或背书。请阅读随附的 NOTICE.txt。
-The license does not clear third-party rights or rules governing the original sculpture, calligraphy, architecture, university identifiers, national flag or external assets. This independent study is not endorsed by the university. See NOTICE.txt.
-
-Applicable license texts are supplied under LICENSES/ or linked by URL. No warranty is provided.

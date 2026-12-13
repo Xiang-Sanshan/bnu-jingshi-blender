@@ -1,0 +1,62 @@
+{
+  "file": "BNU_Preview_1080p.mp4",
+  "bytes": 75580467,
+  "tracks": [
+    {
+      "kind": "vide",
+      "codec": "avc1",
+      "samples": 1440,
+      "duration": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "fps": 24.0
+    },
+    {
+      "kind": "soun",
+      "codec": "mp4a",
+      "samples": 2814,
+      "duration": 60.02133333333333,
+      "sample_rate": 48000
+    }
+  ],
+  "decoded_frames": 1440,
+  "luma_range": [
+    0.0,
+    127.95
+  ],
+  "min_spatial_std_excluding_fades": 15.1494,
+  "min_interframe_difference_excluding_fades": 0.80573,
+  "largest_11_transitions": [
+    133,
+    277,
+    397,
+    517,
+    637,
+    733,
+    841,
+    949,
+    1069,
+    1189,
+    1333
+  ],
+  "expected": [
+    133,
+    277,
+    397,
+    517,
+    637,
+    733,
+    841,
+    949,
+    1069,
+    1189,
+    1333
+  ],
+  "audio": [
+    {
+      "samples": 2880000,
+      "peak_db": -1.65,
+      "rms_db": -19.67
+    }
+  ]
+}

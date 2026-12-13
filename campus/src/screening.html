@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风过木铎 · 试片 / Screening room</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f3f1e9;--bronze:#9c5a2c;--hair:#b8bdb3;--ink:#142922;--mono:Consolas,monospace}
+body{margin:0 auto;padding:28px 4.5vw 45px;max-width:1930px;color:var(--ink);background:var(--paper);font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}
+h1{font:400 clamp(30px,3.1vw,54px)/1.27 'STKaiti','KaiTi',Georgia,serif;letter-spacing:.11em;margin:0}
+h2{font:400 clamp(26px,2.7vw,44px)/1.26 'STSong','SimSun',Georgia,serif;margin:0}
+:lang(en) h1{letter-spacing:.01em;font-family:Georgia,serif}
+header,.heading,.control,.tools,figcaption,footer,.notes{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{border-bottom:1px solid var(--ink);padding-bottom:20px}
+header div{display:flex;gap:22px;align-items:center}
+.heading{padding:23px 0 13px}
+.heading h2 b{color:var(--bronze);font:16px var(--mono);display:inline-block;vertical-align:middle;padding-right:17px}
+#locale{font:italic 16px Georgia,serif}
+#source{font:13px var(--mono);color:var(--bronze);text-align:right}
+button,a,select{cursor:pointer;color:inherit;font:inherit;text-underline-offset:4px;text-decoration:none;outline-offset:4px}
+button{background:transparent;border:0;padding:0}
+button:hover,a:hover,select:hover{color:var(--bronze);text-decoration:underline}
+:focus-visible{outline:2px solid var(--bronze)}
+select{border:0;border-bottom:1px solid var(--hair);padding:3px 0;background:transparent;font:14px/1.4 var(--mono)}
+option{font:15px system-ui,sans-serif}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0;min-width:0}
+figcaption{padding:0 2px 8px;font-size:14px}
+figcaption span{display:flex;align-items:center;gap:11px}
+figcaption b{font:14px var(--mono);color:var(--bronze)}
+video{display:block;background:#16241e;width:100%;aspect-ratio:16 / 9}
+.control{padding:15px 0;border-bottom:1px solid var(--hair)}
+#play{background:#1b3732;color:white;width:108px;height:38px}
+#play:hover{background:var(--bronze)}
+input{flex:1;min-width:0;accent-color:#935228}
+#frame{font:16px var(--mono)}
+.notes{align-items:baseline;padding:15px 0;min-height:85px}
+.notes p{margin:0;max-width:74ch}
+.notes small{font-size:13px;color:#565f55;max-width:52ch}
+#choices{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px;border-top:1px solid var(--hair);padding:17px 0}
+#choices button{display:flex;align-items:baseline;gap:11px;text-align:left;border-bottom:2px solid transparent;padding:5px 0}
+#choices button[aria-pressed=true]{color:var(--bronze);border-bottom-color:var(--bronze)}
+#choices b{font:13px var(--mono);color:var(--bronze)}
+summary{cursor:pointer;font-weight:500;padding:13px 0}
+details{border-top:1px solid var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grid a{min-width:0}
+.grid img{display:block;width:100%;height:13vw;max-height:252px;object-fit:cover;object-position:top;margin-bottom:4px}
+footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--hair);flex-wrap:wrap}
+footer a{text-decoration:underline}
+@media(max-width:900px){#choices{grid-template-columns:repeat(4,minmax(0,1fr))}.notes{display:block}.notes p{margin-bottom:10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid img{height:22vw}}
+@media(max-width:670px){
+body{padding:18px 4vw 28px;font-size:14px}
+header,header div{gap:12px}header div{flex-direction:column;align-items:end;flex-shrink:0}
+.heading{gap:10px;padding:12px 0}#source{font-size:12px}
+main{grid-template-columns:1fr;gap:9px}
+.control{gap:9px}#play{width:90px}.tools{gap:8px}#frame{font-size:14px}
+#choices{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#choices button{gap:5px;font-size:13px}
+figcaption{padding-bottom:6px}h1{font-size:27px}h2{font-size:22px}
+}
+</style>
+</head><body>
+<header><h1 data-en="Screening room">风过木铎 · 审片室</h1>
+<div><a href="Index.html" data-en="Film &amp; map ↗">正片与总图 ↗</a><button id="locale" data-en="中文">English</button></div></header>
+<div class="heading"><h2><b id="id"></b><span id="name"></span></h2><span id="source"></span></div>
+<main>
+<figure><figcaption><span><b>A</b><select id="a" aria-label="片段 A / Take A"></select></span><a id="alink" target="_blank" rel="noopener" data-en="Open ↗">单看 ↗</a></figcaption><video id="left" preload="auto" playsinline muted></video></figure>
+<figure><figcaption><span><b>B</b><select id="b" aria-label="片段 B / Take B"></select></span><a id="blink" target="_blank" rel="noopener" data-en="Open ↗">单看 ↗</a></figcaption><video id="right" preload="auto" playsinline muted></video></figure>
+</main>
+<div class="control">
+<button id="play"></button><div class="tools">
+<button id="back" aria-label="上一帧 / Previous frame">−1</button>
+<button id="next" aria-label="下一帧 / Next frame">+1</button></div>
+<input id="seek" type="range" min="0" max="23" value="0" step="1" aria-label="帧 / Frame">
+<span id="frame"></span></div>
+<section class="notes"><p id="note"></p>
+<small data-en="Each take is a silent one-second test. B defaults to the most recent test. Single-test shots use the same source on both sides. See the master for finished grading and resolution.">每条为 1 秒无声动态试片，B 默认显示最近一轮。仅试拍一次的镜头左右同源。最终色彩和清晰度请看 4K 正片。</small></section>
+<div id="choices"></div>
+<details><summary data-en="Camera and lighting contact sheets">勘景、光线与构图试片</summary><div class="grid" id="grid"></div></details>
+<footer><a href="Iterations.txt" data-en="Review notes and scores ↗">逐轮记录与评分 ↗</a><a href="review/FirstMotion.mp4" data-en="First motion assembly ↗">首轮动态联剪 ↗</a><a href="review/TwelveShots.mp4" data-en="Interim assembly with sound ↗">有声阶段样片 ↗</a><a href="audio/Master.wav" data-en="Complete audio ↗">完整混音 ↗</a></footer>
+<script>
+const shots=__TAKES__;
+const $=id=>document.getElementById(id),v=[$('left'),$('right')],pad=k=>String(k).padStart(2,'0')
+const list=Array.from(document.querySelectorAll('[data-en]')).map(o=>[o,o.textContent,o.dataset.en])
+let l=0,idx=8,paused=true,phase=0,tick=0,serial=0
+function icon(){$('play').textContent=(paused?['▶ 播放','▶ Play']:['Ⅱ 暂停','Ⅱ Pause'])[l]}
+function label(){
+  $('seek').value=phase
+  $('frame').textContent=pad(phase+1)+' / 24'
+  icon()
+}
+function pause(){
+  paused=true;cancelAnimationFrame(tick);v.forEach(z=>z.pause());label()
+}
+function seek(i){
+  pause();phase=(24+i)%24;v.forEach(z=>{z.currentTime=(phase+.15)/24});label()
+}
+function sync(){
+  if(paused)return
+  const t=v[0].currentTime,delta=t-v[1].currentTime
+  if(Math.abs(delta)>.057&&Math.abs(delta)<.945&&!v[1].seeking)v[1].currentTime=t
+  phase=Math.floor(t*24.00001)%24;label()
+  tick=requestAnimationFrame(sync)
+}
+async function play(){
+  if(!paused){pause();return}
+  const me=serial
+  v.forEach(z=>{z.loop=true;z.muted=true})
+  try{
+    await Promise.all(v.map(z=>z.play()))
+    if(serial===me){paused=false;sync()}
+  }catch{if(serial===me)pause()}
+}
+function load(){
+  serial++;pause();phase=0
+  const source=[...shots[idx].clips]
+  for(const [j,key] of ['a','b'].entries()){
+    const url=source[$(key).selectedIndex].url
+    v[j].src=url;v[j].load()
+    $(key+'link').href=url
+  }
+  label()
+}
+function show(i,keep=false){
+  idx=i
+  const t=shots[idx]
+  $('id').textContent=pad(t.n)
+  $('name').textContent=t.title[l]
+  $('source').textContent=(l?'FRAMES  ':'帧  ')+t.first+'–'+t.last+'  ·  24p'
+  $('note').textContent=t.notes[l]
+  Array.from($('choices').children).forEach((el,n)=>el.setAttribute('aria-pressed',String(n===i)))
+  if(!keep){
+    for(const key of ['a','b']){
+      $(key).replaceChildren()
+      t.clips.forEach((z,j)=>$(key).add(new Option(z.id,j)))
+    }
+    $('b').selectedIndex=t.clips.length-1
+    load()
+  }
+}
+function build(keep){
+  document.documentElement.lang=l?'en':'zh-Hans'
+  list.forEach(o=>o[0].textContent=o[l+1])
+  $('choices').replaceChildren()
+  shots.forEach((t,i)=>{
+    const b=document.createElement('button')
+    b.innerHTML='<b>'+pad(i+1)+'</b>'+t.title[l]
+    b.addEventListener('click',()=>show(i))
+    $('choices').appendChild(b)
+  })
+  $('grid').replaceChildren()
+  for(const id of ['R01','R02','R03','R03full','R04','R05full','View','Courtyard','Detail','Extra','Lens','Eye','Edgesfull','Angles47']){
+    const a=document.createElement('a')
+    a.href='review/Iterations/'+id+'.jpg';a.target='_blank';a.rel='noopener'
+    a.innerHTML='<img alt="" loading="lazy" src="'+a.href+'">'+id+' ↗'
+    $('grid').appendChild(a)
+  }
+  show(idx,keep);icon()
+}
+$('locale').onclick=()=>{l=1-l;build(true)}
+$('a').onchange=load;$('b').onchange=load
+$('seek').oninput=e=>seek(Number(e.target.value))
+$('next').onclick=()=>seek(phase+1);$('back').onclick=()=>seek(phase-1)
+$('play').onclick=play
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
+build(false)
+</script></body></html>
